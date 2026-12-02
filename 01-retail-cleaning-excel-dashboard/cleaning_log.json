@@ -1,0 +1,8 @@
+{
+ "raw_rows": 4660,
+ "duplicate_rows_removed": 160,
+ "missing_channel_filled_unknown": 150,
+ "negative_quantity_rows_removed": 12,
+ "missing_quantity_rows_removed": 90,
+ "clean_rows": 4398
+}
