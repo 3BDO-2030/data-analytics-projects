@@ -1,0 +1,2304 @@
+order_id,customer_id,order_date,category,unit_price,quantity,payment,returned
+O00001,C0001,2025-05-28,Fashion,26.98,1,Cash on delivery,False
+O00002,C0001,2025-04-16,Beauty,47.76,1,Card,False
+O00003,C0001,2025-04-11,Home,23.03,3,Cash on delivery,False
+O00004,C0001,2025-11-01,Home,53.73,2,Cash on delivery,False
+O00005,C0003,2025-09-22,Electronics,73.28,2,Card,False
+O00006,C0003,2025-12-18,Home,47.23,2,Cash on delivery,False
+O00007,C0004,2025-03-17,Home,25.17,3,Card,False
+O00008,C0004,2025-02-28,Books,15.11,2,Card,False
+O00009,C0005,2025-09-28,Electronics,26.68,3,Card,False
+O00010,C0006,2025-12-07,Fashion,32.65,3,Cash on delivery,False
+O00011,C0006,2025-10-14,Home,48.4,2,Cash on delivery,False
+O00012,C0007,2024-10-18,Beauty,22.56,3,Card,False
+O00013,C0007,2024-07-07,Home,35.4,2,Card,False
+O00014,C0008,2024-03-11,Electronics,70.62,3,Card,False
+O00015,C0008,2025-01-06,Fashion,26.59,3,Card,False
+O00016,C0010,2024-11-13,Beauty,27.39,1,Cash on delivery,False
+O00017,C0011,2025-10-25,Electronics,76.54,3,Cash on delivery,False
+O00018,C0011,2025-11-20,Electronics,82.54,1,Cash on delivery,False
+O00019,C0012,2025-10-09,Home,6.86,1,Card,False
+O00020,C0014,2025-04-09,Fashion,30.55,3,Cash on delivery,False
+O00021,C0014,2025-03-23,Fashion,71.96,3,Card,False
+O00022,C0014,2025-10-15,Electronics,12.65,1,Card,False
+O00023,C0014,2025-02-07,Fashion,55.79,2,Wallet,False
+O00024,C0015,2025-09-12,Home,6.2,1,Card,False
+O00025,C0016,2024-04-15,Fashion,78.83,3,Wallet,False
+O00026,C0019,2025-03-26,Beauty,45.28,1,Cash on delivery,False
+O00027,C0019,2024-12-28,Electronics,79.88,3,Card,False
+O00028,C0020,2025-08-09,Books,9.09,3,Cash on delivery,False
+O00029,C0021,2024-11-17,Electronics,40.51,3,Wallet,False
+O00030,C0021,2024-09-07,Fashion,23.34,1,Cash on delivery,False
+O00031,C0022,2024-11-20,Fashion,73.65,1,Card,False
+O00032,C0022,2024-10-10,Electronics,47.83,2,Card,False
+O00033,C0023,2024-10-22,Electronics,68.5,2,Card,False
+O00034,C0023,2025-11-07,Electronics,69.41,1,Cash on delivery,False
+O00035,C0023,2024-09-06,Home,23.61,3,Cash on delivery,False
+O00036,C0024,2025-07-14,Home,52.29,3,Card,False
+O00037,C0025,2024-07-30,Beauty,16.95,3,Cash on delivery,False
+O00038,C0025,2024-12-06,Books,9.58,2,Wallet,False
+O00039,C0028,2025-06-03,Fashion,11.18,1,Cash on delivery,False
+O00040,C0030,2025-08-18,Fashion,52.9,3,Card,False
+O00041,C0030,2025-02-14,Beauty,5.15,2,Cash on delivery,False
+O00042,C0030,2025-03-29,Electronics,22.54,1,Card,False
+O00043,C0031,2025-05-22,Home,41.92,1,Cash on delivery,False
+O00044,C0032,2025-05-16,Home,33.48,1,Cash on delivery,False
+O00045,C0032,2024-12-23,Fashion,24.03,1,Card,False
+O00046,C0032,2025-01-09,Home,38.45,3,Card,True
+O00047,C0033,2025-12-17,Electronics,51.2,2,Wallet,True
+O00048,C0034,2025-08-10,Home,8.86,1,Wallet,True
+O00049,C0034,2025-07-26,Beauty,25.59,1,Card,False
+O00050,C0036,2025-06-03,Fashion,46.74,2,Cash on delivery,False
+O00051,C0038,2024-11-29,Home,27.85,2,Cash on delivery,False
+O00052,C0038,2025-01-23,Fashion,79.92,2,Cash on delivery,False
+O00053,C0041,2025-02-23,Fashion,52.07,1,Cash on delivery,False
+O00054,C0042,2025-09-26,Fashion,21.01,2,Wallet,False
+O00055,C0043,2024-06-08,Fashion,28.25,2,Cash on delivery,False
+O00056,C0044,2025-11-25,Home,16.88,1,Card,False
+O00057,C0044,2025-09-06,Electronics,83.98,1,Card,False
+O00058,C0044,2025-09-15,Fashion,23.96,1,Cash on delivery,False
+O00059,C0044,2025-12-13,Books,9.67,1,Card,False
+O00060,C0044,2025-08-26,Beauty,20.32,2,Cash on delivery,False
+O00061,C0045,2025-05-24,Fashion,65.14,2,Card,False
+O00062,C0046,2024-05-19,Fashion,60.78,1,Card,False
+O00063,C0047,2024-04-04,Books,3.29,3,Card,False
+O00064,C0048,2025-09-22,Beauty,47.05,3,Card,True
+O00065,C0049,2024-01-25,Beauty,27.2,3,Wallet,True
+O00066,C0050,2024-04-11,Home,28.06,3,Card,False
+O00067,C0050,2024-08-14,Electronics,113.92,2,Card,False
+O00068,C0051,2025-02-14,Books,5.86,2,Card,False
+O00069,C0053,2025-05-22,Home,34.69,1,Card,False
+O00070,C0053,2025-02-25,Beauty,12.44,2,Wallet,False
+O00071,C0053,2025-01-11,Electronics,53.1,3,Cash on delivery,False
+O00072,C0054,2025-08-31,Home,12.93,2,Wallet,False
+O00073,C0058,2024-12-29,Electronics,25.76,2,Cash on delivery,False
+O00074,C0058,2025-02-18,Beauty,20.13,2,Cash on delivery,False
+O00075,C0059,2025-10-08,Home,27.87,2,Card,False
+O00076,C0059,2025-02-15,Electronics,66.5,3,Cash on delivery,False
+O00077,C0059,2025-07-01,Home,50.01,3,Card,False
+O00078,C0060,2024-12-05,Books,4.74,1,Card,False
+O00079,C0060,2025-09-28,Books,7.98,2,Card,False
+O00080,C0060,2025-05-10,Home,28.79,2,Card,False
+O00081,C0062,2025-03-03,Books,24.72,2,Card,False
+O00082,C0063,2024-07-03,Books,23.03,3,Cash on delivery,False
+O00083,C0064,2025-12-24,Home,50.93,1,Card,False
+O00084,C0064,2025-12-13,Fashion,31.26,1,Cash on delivery,False
+O00085,C0065,2024-02-17,Electronics,38.09,3,Cash on delivery,True
+O00086,C0065,2024-01-13,Beauty,39.58,1,Wallet,False
+O00087,C0067,2024-05-17,Fashion,57.26,1,Cash on delivery,False
+O00088,C0067,2024-05-27,Electronics,48.43,2,Cash on delivery,False
+O00089,C0067,2024-09-08,Home,28.12,3,Wallet,False
+O00090,C0069,2025-06-08,Electronics,18.81,1,Card,False
+O00091,C0071,2025-03-05,Books,5.56,2,Cash on delivery,False
+O00092,C0072,2025-12-12,Electronics,56.5,2,Wallet,False
+O00093,C0073,2024-10-19,Electronics,80.53,2,Cash on delivery,False
+O00094,C0073,2024-09-16,Books,18.22,2,Wallet,False
+O00095,C0074,2025-02-08,Home,15.93,2,Card,False
+O00096,C0075,2024-02-01,Books,4.11,1,Card,False
+O00097,C0075,2024-03-02,Electronics,76.96,3,Card,False
+O00098,C0076,2025-06-04,Fashion,10.4,2,Cash on delivery,False
+O00099,C0076,2025-06-17,Beauty,16.21,1,Card,True
+O00100,C0078,2025-06-26,Fashion,48.96,3,Cash on delivery,False
+O00101,C0079,2024-05-07,Home,25.07,2,Wallet,False
+O00102,C0079,2024-10-19,Electronics,70.72,1,Cash on delivery,False
+O00103,C0079,2024-10-14,Electronics,38.92,2,Card,False
+O00104,C0080,2025-02-05,Books,22.44,3,Card,False
+O00105,C0081,2024-08-23,Beauty,12.87,2,Card,False
+O00106,C0081,2024-09-07,Fashion,75.01,1,Card,False
+O00107,C0082,2025-11-21,Fashion,35.46,3,Cash on delivery,False
+O00108,C0083,2025-10-19,Beauty,46.82,3,Card,False
+O00109,C0084,2024-07-20,Fashion,76.21,3,Card,False
+O00110,C0084,2024-07-28,Beauty,28.91,2,Cash on delivery,False
+O00111,C0084,2024-10-02,Books,20.18,3,Card,True
+O00112,C0084,2024-08-16,Home,53.14,3,Card,False
+O00113,C0084,2024-09-11,Fashion,72.84,1,Card,False
+O00114,C0085,2025-04-01,Books,22.36,3,Card,False
+O00115,C0086,2025-11-04,Books,24.58,1,Cash on delivery,False
+O00116,C0086,2025-12-02,Beauty,38.55,1,Wallet,False
+O00117,C0086,2025-10-26,Beauty,6.16,2,Card,False
+O00118,C0086,2025-12-26,Beauty,35.06,1,Cash on delivery,False
+O00119,C0087,2025-09-17,Fashion,64.0,3,Card,False
+O00120,C0087,2025-12-14,Fashion,27.94,3,Card,True
+O00121,C0088,2025-07-16,Electronics,28.74,3,Card,False
+O00122,C0089,2025-05-27,Home,42.44,2,Card,False
+O00123,C0089,2025-05-02,Fashion,69.88,1,Card,True
+O00124,C0089,2025-05-23,Fashion,26.29,1,Card,False
+O00125,C0092,2025-03-07,Home,13.57,1,Cash on delivery,False
+O00126,C0092,2024-12-21,Books,22.32,1,Card,False
+O00127,C0092,2025-01-29,Electronics,57.0,3,Cash on delivery,False
+O00128,C0093,2024-03-11,Books,21.22,1,Card,False
+O00129,C0093,2024-07-23,Fashion,32.19,1,Card,False
+O00130,C0094,2024-07-18,Fashion,53.07,3,Card,True
+O00131,C0094,2025-05-23,Home,25.27,1,Cash on delivery,False
+O00132,C0095,2025-01-14,Electronics,15.29,1,Card,False
+O00133,C0095,2025-01-26,Fashion,22.92,3,Cash on delivery,False
+O00134,C0096,2025-06-30,Electronics,113.75,1,Card,False
+O00135,C0097,2025-01-07,Home,56.34,2,Card,False
+O00136,C0098,2025-03-12,Fashion,60.31,3,Cash on delivery,False
+O00137,C0099,2025-09-01,Home,56.4,3,Cash on delivery,False
+O00138,C0100,2025-05-16,Home,44.14,2,Card,False
+O00139,C0100,2025-06-21,Beauty,45.07,3,Wallet,False
+O00140,C0100,2025-08-14,Home,23.73,1,Card,False
+O00141,C0101,2024-12-23,Books,7.88,3,Card,False
+O00142,C0101,2024-09-10,Books,19.88,2,Card,False
+O00143,C0101,2024-12-18,Fashion,38.63,2,Cash on delivery,False
+O00144,C0101,2025-02-11,Home,58.2,3,Card,False
+O00145,C0102,2025-05-03,Beauty,43.64,2,Cash on delivery,False
+O00146,C0102,2025-04-01,Electronics,90.89,2,Card,False
+O00147,C0102,2025-04-03,Electronics,101.99,2,Card,False
+O00148,C0102,2025-05-10,Books,9.05,2,Wallet,False
+O00149,C0102,2025-09-11,Home,55.96,2,Card,False
+O00150,C0103,2025-02-26,Beauty,32.01,1,Cash on delivery,False
+O00151,C0103,2025-10-05,Home,55.25,2,Cash on delivery,False
+O00152,C0103,2025-03-09,Beauty,17.29,1,Card,False
+O00153,C0104,2024-11-30,Electronics,39.46,1,Card,False
+O00154,C0107,2024-10-23,Home,24.4,2,Card,False
+O00155,C0107,2025-01-31,Fashion,30.57,2,Wallet,False
+O00156,C0108,2025-03-05,Fashion,31.2,1,Cash on delivery,False
+O00157,C0109,2024-10-30,Electronics,23.71,3,Wallet,True
+O00158,C0109,2024-11-15,Electronics,115.01,3,Card,False
+O00159,C0110,2024-12-31,Fashion,72.71,2,Card,False
+O00160,C0110,2024-09-01,Fashion,56.01,3,Wallet,False
+O00161,C0110,2024-09-08,Fashion,30.15,3,Card,False
+O00162,C0111,2024-05-16,Electronics,69.83,1,Wallet,False
+O00163,C0111,2024-08-15,Electronics,102.71,2,Cash on delivery,False
+O00164,C0111,2024-08-27,Fashion,74.09,3,Card,False
+O00165,C0114,2024-11-07,Home,47.37,3,Card,False
+O00166,C0114,2025-01-30,Books,5.19,2,Card,False
+O00167,C0114,2025-05-30,Electronics,89.23,2,Card,False
+O00168,C0115,2024-11-22,Beauty,32.97,2,Cash on delivery,False
+O00169,C0119,2025-03-17,Home,35.51,1,Cash on delivery,False
+O00170,C0119,2025-03-15,Home,35.98,3,Card,False
+O00171,C0119,2025-09-23,Fashion,48.8,1,Cash on delivery,False
+O00172,C0119,2025-03-27,Fashion,57.58,2,Card,True
+O00173,C0120,2025-04-05,Beauty,9.62,2,Card,False
+O00174,C0120,2025-10-19,Fashion,71.08,1,Cash on delivery,True
+O00175,C0120,2024-12-20,Books,19.61,2,Cash on delivery,False
+O00176,C0120,2025-05-30,Books,4.65,1,Cash on delivery,False
+O00177,C0120,2025-05-10,Books,4.43,1,Wallet,False
+O00178,C0120,2025-03-08,Home,17.08,2,Card,False
+O00179,C0121,2025-09-01,Fashion,77.84,3,Wallet,False
+O00180,C0121,2025-09-18,Electronics,105.84,2,Cash on delivery,False
+O00181,C0122,2024-11-09,Books,14.31,3,Card,False
+O00182,C0122,2025-05-15,Fashion,52.95,3,Cash on delivery,False
+O00183,C0123,2025-03-22,Home,21.37,3,Cash on delivery,False
+O00184,C0123,2025-05-05,Books,17.11,3,Cash on delivery,False
+O00185,C0124,2025-01-20,Beauty,12.85,3,Cash on delivery,False
+O00186,C0124,2025-06-03,Home,10.63,2,Cash on delivery,False
+O00187,C0126,2025-12-28,Electronics,41.78,3,Card,False
+O00188,C0128,2025-01-29,Electronics,42.5,1,Card,False
+O00189,C0128,2025-07-27,Beauty,26.17,3,Cash on delivery,False
+O00190,C0129,2025-07-21,Electronics,101.7,3,Card,False
+O00191,C0129,2025-08-16,Beauty,7.59,1,Card,True
+O00192,C0129,2024-11-27,Fashion,13.97,3,Cash on delivery,True
+O00193,C0129,2025-01-28,Home,9.47,1,Wallet,False
+O00194,C0130,2025-01-15,Fashion,14.15,3,Card,False
+O00195,C0130,2025-04-27,Beauty,24.16,3,Cash on delivery,False
+O00196,C0133,2024-11-27,Books,21.24,1,Cash on delivery,False
+O00197,C0134,2025-09-21,Home,20.93,2,Cash on delivery,False
+O00198,C0134,2025-12-08,Electronics,45.13,3,Wallet,True
+O00199,C0135,2024-10-03,Beauty,21.81,3,Cash on delivery,False
+O00200,C0135,2024-12-17,Electronics,12.7,1,Wallet,False
+O00201,C0135,2024-07-25,Electronics,117.89,3,Cash on delivery,False
+O00202,C0136,2024-10-19,Electronics,92.99,1,Cash on delivery,False
+O00203,C0137,2025-12-16,Books,23.95,1,Cash on delivery,False
+O00204,C0137,2025-12-13,Electronics,92.37,2,Wallet,False
+O00205,C0138,2025-11-27,Electronics,118.65,1,Cash on delivery,False
+O00206,C0139,2024-06-07,Home,53.39,1,Wallet,False
+O00207,C0139,2024-06-15,Electronics,112.09,1,Cash on delivery,False
+O00208,C0139,2024-06-15,Fashion,57.17,2,Cash on delivery,True
+O00209,C0139,2024-09-25,Books,16.82,3,Wallet,False
+O00210,C0139,2024-07-05,Books,15.95,1,Card,False
+O00211,C0140,2024-02-05,Beauty,41.5,3,Cash on delivery,False
+O00212,C0141,2025-09-09,Books,19.07,1,Card,False
+O00213,C0142,2024-05-05,Electronics,54.52,1,Card,False
+O00214,C0143,2025-04-02,Fashion,63.79,2,Cash on delivery,False
+O00215,C0143,2024-09-17,Home,19.33,1,Wallet,False
+O00216,C0143,2024-10-28,Electronics,117.28,3,Cash on delivery,False
+O00217,C0143,2025-01-09,Fashion,61.91,3,Cash on delivery,False
+O00218,C0143,2025-01-15,Books,14.14,3,Cash on delivery,False
+O00219,C0144,2024-12-13,Electronics,57.95,1,Wallet,False
+O00220,C0146,2024-11-24,Electronics,61.46,2,Card,False
+O00221,C0146,2024-04-24,Home,32.78,3,Cash on delivery,False
+O00222,C0146,2025-04-30,Fashion,26.48,2,Cash on delivery,False
+O00223,C0147,2025-04-26,Fashion,12.76,2,Card,True
+O00224,C0148,2025-03-21,Beauty,11.06,2,Card,False
+O00225,C0148,2025-02-04,Beauty,15.79,1,Card,False
+O00226,C0148,2025-01-28,Fashion,66.32,1,Cash on delivery,False
+O00227,C0153,2025-11-20,Home,59.67,3,Cash on delivery,False
+O00228,C0154,2025-03-26,Electronics,79.38,3,Cash on delivery,False
+O00229,C0154,2025-03-16,Beauty,47.47,3,Card,False
+O00230,C0156,2025-11-26,Fashion,15.1,3,Cash on delivery,False
+O00231,C0157,2025-08-27,Fashion,27.56,1,Cash on delivery,False
+O00232,C0157,2025-10-29,Fashion,70.82,2,Card,False
+O00233,C0159,2024-09-20,Electronics,83.08,2,Cash on delivery,True
+O00234,C0159,2024-10-17,Books,9.74,1,Wallet,False
+O00235,C0159,2024-05-20,Books,6.42,2,Wallet,False
+O00236,C0159,2024-07-19,Electronics,65.06,2,Card,False
+O00237,C0159,2024-12-31,Electronics,14.27,2,Card,False
+O00238,C0160,2025-06-23,Beauty,30.74,3,Wallet,False
+O00239,C0160,2025-06-10,Books,18.55,3,Cash on delivery,False
+O00240,C0161,2024-05-27,Fashion,60.72,1,Card,True
+O00241,C0161,2024-06-08,Home,8.81,3,Card,True
+O00242,C0161,2024-06-28,Electronics,50.69,1,Cash on delivery,False
+O00243,C0162,2025-07-05,Electronics,114.19,1,Cash on delivery,False
+O00244,C0163,2025-11-19,Fashion,77.74,3,Cash on delivery,False
+O00245,C0164,2024-06-28,Electronics,90.5,2,Cash on delivery,False
+O00246,C0165,2025-11-20,Home,30.57,1,Card,False
+O00247,C0165,2025-03-12,Home,14.51,1,Card,False
+O00248,C0166,2024-03-14,Home,37.53,3,Cash on delivery,False
+O00249,C0167,2024-07-12,Fashion,37.62,3,Card,False
+O00250,C0167,2024-06-29,Electronics,105.47,3,Card,False
+O00251,C0168,2024-10-22,Electronics,45.25,1,Cash on delivery,False
+O00252,C0168,2024-11-04,Beauty,33.05,3,Card,False
+O00253,C0169,2025-10-02,Books,13.05,1,Card,False
+O00254,C0170,2025-12-22,Home,50.25,2,Card,False
+O00255,C0171,2025-07-10,Electronics,103.97,3,Card,False
+O00256,C0171,2025-06-09,Home,31.95,1,Card,False
+O00257,C0172,2025-04-09,Electronics,89.05,2,Card,False
+O00258,C0172,2025-03-12,Books,10.75,1,Card,False
+O00259,C0172,2025-07-31,Electronics,16.46,3,Wallet,False
+O00260,C0174,2024-03-09,Books,14.12,1,Cash on delivery,False
+O00261,C0174,2024-05-02,Beauty,21.44,3,Card,False
+O00262,C0175,2025-01-15,Beauty,27.4,2,Cash on delivery,False
+O00263,C0175,2025-02-02,Beauty,8.2,1,Wallet,False
+O00264,C0175,2024-12-01,Home,27.73,3,Cash on delivery,False
+O00265,C0177,2024-11-11,Beauty,13.17,3,Card,False
+O00266,C0177,2025-09-16,Fashion,10.8,3,Cash on delivery,False
+O00267,C0177,2025-01-27,Electronics,40.87,1,Cash on delivery,False
+O00268,C0178,2024-05-30,Electronics,10.29,3,Card,True
+O00269,C0178,2024-07-03,Fashion,70.0,3,Card,False
+O00270,C0178,2024-08-15,Books,3.52,2,Cash on delivery,False
+O00271,C0179,2025-09-10,Fashion,10.67,1,Cash on delivery,False
+O00272,C0180,2025-07-14,Home,12.89,2,Wallet,False
+O00273,C0181,2024-02-14,Electronics,106.13,2,Cash on delivery,True
+O00274,C0181,2024-02-28,Electronics,103.73,1,Cash on delivery,False
+O00275,C0181,2024-02-04,Home,54.19,1,Cash on delivery,False
+O00276,C0183,2025-09-21,Beauty,37.04,2,Card,False
+O00277,C0184,2025-02-14,Home,6.35,2,Card,False
+O00278,C0185,2025-01-16,Beauty,34.83,1,Cash on delivery,False
+O00279,C0186,2025-10-07,Fashion,48.94,1,Cash on delivery,False
+O00280,C0188,2025-07-09,Electronics,72.85,2,Cash on delivery,False
+O00281,C0188,2025-08-17,Fashion,30.51,2,Card,False
+O00282,C0189,2024-10-15,Fashion,12.13,1,Card,False
+O00283,C0189,2025-04-23,Electronics,22.98,3,Cash on delivery,False
+O00284,C0189,2025-05-29,Fashion,79.59,3,Card,False
+O00285,C0189,2024-12-05,Electronics,64.82,2,Card,False
+O00286,C0190,2025-05-15,Home,24.82,1,Wallet,False
+O00287,C0190,2025-01-20,Fashion,10.97,3,Cash on delivery,False
+O00288,C0190,2025-03-24,Home,31.68,2,Card,False
+O00289,C0192,2024-05-14,Home,47.26,2,Cash on delivery,False
+O00290,C0193,2024-05-27,Fashion,76.75,3,Cash on delivery,True
+O00291,C0195,2024-10-01,Electronics,82.67,2,Cash on delivery,False
+O00292,C0195,2025-02-14,Electronics,112.29,3,Wallet,True
+O00293,C0196,2025-08-06,Electronics,87.75,1,Card,False
+O00294,C0196,2025-08-01,Beauty,24.4,1,Card,False
+O00295,C0197,2024-02-11,Fashion,79.93,1,Card,False
+O00296,C0197,2024-05-06,Home,12.04,3,Card,False
+O00297,C0197,2024-07-03,Beauty,35.24,3,Card,False
+O00298,C0199,2024-06-21,Books,16.55,3,Card,False
+O00299,C0199,2024-06-26,Fashion,58.17,3,Wallet,False
+O00300,C0201,2025-11-20,Electronics,17.69,3,Card,False
+O00301,C0202,2024-07-29,Electronics,49.58,3,Cash on delivery,False
+O00302,C0202,2024-11-28,Fashion,28.23,2,Cash on delivery,False
+O00303,C0203,2025-07-05,Electronics,33.68,1,Cash on delivery,False
+O00304,C0203,2025-05-10,Home,13.87,1,Cash on delivery,False
+O00305,C0204,2025-12-05,Fashion,79.36,1,Card,False
+O00306,C0205,2025-04-02,Fashion,73.11,1,Wallet,False
+O00307,C0206,2024-11-13,Electronics,63.23,1,Card,False
+O00308,C0206,2024-07-02,Electronics,80.63,3,Card,False
+O00309,C0207,2025-02-25,Beauty,39.21,2,Cash on delivery,False
+O00310,C0207,2025-07-02,Fashion,53.46,3,Cash on delivery,False
+O00311,C0207,2025-11-09,Books,11.7,2,Card,False
+O00312,C0207,2025-11-05,Books,23.85,3,Cash on delivery,False
+O00313,C0207,2025-07-06,Fashion,25.53,2,Cash on delivery,False
+O00314,C0208,2025-01-13,Electronics,68.76,1,Cash on delivery,False
+O00315,C0208,2025-01-06,Electronics,81.99,3,Cash on delivery,False
+O00316,C0208,2025-11-17,Home,54.67,1,Card,False
+O00317,C0208,2025-05-29,Beauty,20.73,1,Cash on delivery,False
+O00318,C0209,2025-11-04,Electronics,109.95,2,Card,False
+O00319,C0210,2025-05-17,Home,22.24,1,Card,False
+O00320,C0210,2025-04-27,Fashion,28.57,3,Cash on delivery,False
+O00321,C0210,2025-12-14,Electronics,43.57,2,Cash on delivery,True
+O00322,C0211,2024-11-12,Beauty,28.16,2,Card,True
+O00323,C0211,2024-12-22,Fashion,60.76,3,Wallet,False
+O00324,C0211,2024-11-16,Home,27.78,2,Card,False
+O00325,C0212,2024-06-26,Books,17.06,3,Card,False
+O00326,C0214,2024-09-02,Home,17.44,1,Card,True
+O00327,C0214,2025-03-04,Home,43.79,1,Cash on delivery,False
+O00328,C0215,2025-09-05,Beauty,11.2,3,Card,False
+O00329,C0216,2025-10-07,Electronics,79.53,3,Cash on delivery,False
+O00330,C0217,2025-07-17,Fashion,59.73,2,Cash on delivery,False
+O00331,C0217,2025-04-17,Fashion,23.9,2,Card,False
+O00332,C0217,2025-01-02,Home,49.36,2,Card,False
+O00333,C0217,2024-11-25,Electronics,77.25,1,Cash on delivery,False
+O00334,C0218,2025-12-04,Fashion,31.47,3,Cash on delivery,True
+O00335,C0219,2025-02-09,Beauty,12.04,2,Card,False
+O00336,C0219,2025-01-22,Fashion,76.3,3,Cash on delivery,False
+O00337,C0221,2025-10-31,Fashion,21.04,3,Cash on delivery,False
+O00338,C0222,2025-08-06,Electronics,114.63,2,Card,False
+O00339,C0224,2025-12-31,Home,43.8,2,Card,False
+O00340,C0224,2025-12-17,Beauty,17.58,1,Card,False
+O00341,C0225,2024-08-12,Beauty,12.82,3,Card,False
+O00342,C0227,2025-12-07,Books,4.75,3,Card,False
+O00343,C0229,2024-07-29,Fashion,44.54,3,Card,False
+O00344,C0230,2025-04-20,Books,14.2,2,Cash on delivery,False
+O00345,C0230,2025-09-12,Beauty,5.22,1,Card,False
+O00346,C0230,2025-02-07,Beauty,33.74,3,Card,False
+O00347,C0231,2025-10-31,Fashion,41.31,2,Card,False
+O00348,C0232,2025-11-07,Electronics,99.53,3,Card,False
+O00349,C0233,2025-09-08,Books,21.11,3,Card,False
+O00350,C0234,2025-06-01,Beauty,9.59,1,Cash on delivery,False
+O00351,C0234,2025-06-19,Home,30.84,2,Card,False
+O00352,C0235,2024-09-12,Electronics,32.81,3,Cash on delivery,False
+O00353,C0236,2025-12-28,Home,39.24,3,Card,False
+O00354,C0236,2025-10-27,Fashion,27.59,3,Cash on delivery,False
+O00355,C0237,2025-08-03,Fashion,52.28,3,Card,False
+O00356,C0237,2024-11-21,Fashion,69.54,2,Cash on delivery,False
+O00357,C0237,2024-12-30,Electronics,55.06,3,Card,False
+O00358,C0239,2025-10-27,Books,14.27,1,Card,False
+O00359,C0239,2025-09-29,Fashion,48.77,3,Card,False
+O00360,C0240,2025-12-14,Home,47.09,3,Cash on delivery,False
+O00361,C0242,2025-12-21,Fashion,56.64,2,Card,False
+O00362,C0243,2025-03-31,Beauty,49.49,3,Wallet,False
+O00363,C0243,2025-07-21,Beauty,49.32,3,Wallet,False
+O00364,C0245,2025-10-03,Fashion,65.46,2,Card,False
+O00365,C0247,2025-04-14,Beauty,5.51,2,Card,False
+O00366,C0247,2025-03-28,Beauty,26.89,3,Cash on delivery,False
+O00367,C0249,2025-08-13,Home,41.28,2,Cash on delivery,False
+O00368,C0249,2025-07-17,Home,23.98,1,Cash on delivery,False
+O00369,C0250,2025-01-01,Electronics,19.14,2,Cash on delivery,False
+O00370,C0250,2024-07-27,Electronics,85.03,2,Card,False
+O00371,C0250,2024-09-20,Fashion,60.35,2,Wallet,False
+O00372,C0251,2024-07-20,Fashion,10.42,3,Cash on delivery,False
+O00373,C0251,2025-01-04,Beauty,32.83,1,Cash on delivery,False
+O00374,C0251,2024-10-29,Beauty,27.61,1,Cash on delivery,False
+O00375,C0252,2024-07-20,Electronics,69.67,1,Cash on delivery,False
+O00376,C0252,2024-05-28,Books,23.3,3,Cash on delivery,False
+O00377,C0252,2024-06-13,Home,15.13,2,Wallet,False
+O00378,C0252,2024-06-08,Beauty,30.15,3,Card,False
+O00379,C0252,2024-08-20,Electronics,51.35,1,Wallet,False
+O00380,C0253,2024-10-01,Electronics,116.8,3,Cash on delivery,False
+O00381,C0254,2025-10-15,Electronics,39.5,3,Cash on delivery,False
+O00382,C0255,2024-12-22,Home,43.87,2,Cash on delivery,False
+O00383,C0255,2025-03-28,Beauty,21.89,2,Cash on delivery,False
+O00384,C0255,2024-10-16,Fashion,74.19,3,Cash on delivery,False
+O00385,C0255,2024-11-09,Home,21.47,2,Wallet,False
+O00386,C0256,2024-12-18,Home,43.2,2,Wallet,False
+O00387,C0257,2025-05-18,Fashion,13.79,3,Card,False
+O00388,C0257,2024-05-16,Beauty,11.86,3,Cash on delivery,False
+O00389,C0258,2025-12-14,Electronics,88.55,1,Cash on delivery,False
+O00390,C0258,2024-10-07,Books,12.64,1,Card,False
+O00391,C0259,2024-09-27,Books,24.65,1,Cash on delivery,False
+O00392,C0260,2024-11-26,Books,11.92,2,Card,False
+O00393,C0262,2025-10-25,Home,48.31,1,Wallet,False
+O00394,C0262,2025-10-31,Home,42.14,2,Card,False
+O00395,C0263,2025-10-06,Books,7.44,1,Cash on delivery,False
+O00396,C0265,2025-01-01,Home,54.4,2,Cash on delivery,False
+O00397,C0265,2024-09-19,Books,17.3,1,Card,False
+O00398,C0265,2025-11-13,Home,48.19,3,Card,False
+O00399,C0266,2024-04-25,Beauty,34.26,1,Card,False
+O00400,C0266,2024-05-21,Books,7.93,1,Wallet,False
+O00401,C0267,2024-10-16,Electronics,15.28,1,Wallet,False
+O00402,C0267,2024-07-15,Fashion,59.49,3,Card,False
+O00403,C0267,2025-06-25,Electronics,61.76,3,Card,False
+O00404,C0268,2024-08-01,Home,50.05,1,Card,False
+O00405,C0268,2024-06-06,Electronics,32.47,1,Wallet,False
+O00406,C0268,2024-10-07,Beauty,31.18,3,Cash on delivery,False
+O00407,C0268,2025-10-15,Beauty,30.25,2,Card,False
+O00408,C0269,2025-11-02,Fashion,25.89,2,Cash on delivery,False
+O00409,C0270,2024-06-17,Electronics,92.27,2,Wallet,False
+O00410,C0270,2024-08-31,Home,39.09,1,Cash on delivery,False
+O00411,C0270,2024-08-05,Beauty,31.11,1,Card,False
+O00412,C0271,2025-06-05,Books,23.37,2,Cash on delivery,False
+O00413,C0272,2024-09-09,Fashion,63.28,3,Card,False
+O00414,C0272,2024-10-18,Electronics,11.25,2,Wallet,False
+O00415,C0272,2024-08-21,Beauty,37.83,2,Cash on delivery,False
+O00416,C0272,2024-08-24,Electronics,86.33,2,Cash on delivery,False
+O00417,C0272,2024-12-19,Home,12.59,1,Card,False
+O00418,C0272,2024-06-08,Electronics,85.01,1,Card,True
+O00419,C0272,2024-10-20,Electronics,58.0,1,Cash on delivery,False
+O00420,C0274,2024-04-22,Home,21.55,3,Card,False
+O00421,C0274,2024-08-07,Fashion,69.05,2,Card,False
+O00422,C0275,2025-02-14,Home,19.56,2,Card,True
+O00423,C0277,2024-12-31,Electronics,42.72,2,Card,False
+O00424,C0278,2025-11-27,Fashion,75.31,2,Wallet,False
+O00425,C0280,2025-08-21,Fashion,77.95,2,Card,False
+O00426,C0280,2025-07-25,Home,25.92,1,Wallet,False
+O00427,C0281,2025-11-05,Electronics,72.58,2,Card,False
+O00428,C0283,2025-05-30,Books,6.7,1,Card,False
+O00429,C0285,2025-02-03,Fashion,44.36,1,Wallet,False
+O00430,C0285,2025-05-11,Home,48.31,1,Cash on delivery,False
+O00431,C0285,2025-05-07,Electronics,94.74,3,Cash on delivery,False
+O00432,C0288,2024-09-24,Home,36.07,3,Card,False
+O00433,C0289,2024-12-20,Books,3.9,2,Cash on delivery,False
+O00434,C0290,2025-05-17,Beauty,33.69,1,Card,False
+O00435,C0290,2025-05-18,Home,36.7,3,Card,False
+O00436,C0292,2024-07-13,Fashion,70.99,3,Cash on delivery,False
+O00437,C0293,2024-05-22,Electronics,32.67,1,Card,False
+O00438,C0293,2024-03-02,Fashion,9.76,3,Cash on delivery,False
+O00439,C0293,2024-04-22,Fashion,47.95,2,Cash on delivery,False
+O00440,C0293,2024-04-06,Fashion,78.19,1,Cash on delivery,False
+O00441,C0295,2024-12-08,Beauty,6.44,3,Card,False
+O00442,C0295,2025-04-11,Electronics,20.16,1,Cash on delivery,False
+O00443,C0296,2024-05-22,Books,9.23,2,Card,False
+O00444,C0296,2024-07-20,Electronics,13.29,1,Card,False
+O00445,C0297,2025-05-16,Books,4.06,1,Card,False
+O00446,C0297,2025-01-06,Fashion,55.05,1,Cash on delivery,False
+O00447,C0297,2025-04-14,Electronics,55.22,2,Wallet,False
+O00448,C0298,2025-02-21,Fashion,76.18,1,Card,False
+O00449,C0299,2025-11-23,Fashion,77.1,3,Card,False
+O00450,C0300,2025-07-07,Home,46.46,3,Card,False
+O00451,C0300,2025-09-11,Electronics,20.99,3,Cash on delivery,False
+O00452,C0300,2025-06-27,Beauty,32.52,1,Cash on delivery,False
+O00453,C0301,2024-10-14,Home,37.5,1,Wallet,False
+O00454,C0302,2025-09-25,Fashion,26.73,2,Cash on delivery,True
+O00455,C0302,2025-07-11,Home,33.26,3,Card,False
+O00456,C0303,2025-11-07,Books,11.53,2,Card,False
+O00457,C0304,2025-10-03,Electronics,20.91,2,Card,False
+O00458,C0304,2025-10-14,Home,59.55,2,Card,False
+O00459,C0305,2025-04-30,Electronics,104.95,3,Card,False
+O00460,C0305,2025-10-03,Fashion,23.54,1,Card,False
+O00461,C0305,2025-07-06,Electronics,81.14,3,Cash on delivery,False
+O00462,C0305,2025-04-25,Fashion,62.13,1,Card,False
+O00463,C0306,2024-09-01,Electronics,37.05,3,Card,False
+O00464,C0306,2024-12-25,Electronics,26.61,3,Cash on delivery,False
+O00465,C0307,2025-12-25,Beauty,34.79,2,Card,False
+O00466,C0308,2024-08-09,Beauty,15.15,3,Card,False
+O00467,C0308,2024-04-26,Books,19.62,1,Cash on delivery,False
+O00468,C0308,2024-07-06,Fashion,25.97,1,Card,True
+O00469,C0308,2024-09-07,Home,30.74,3,Wallet,False
+O00470,C0308,2024-06-23,Home,15.21,2,Cash on delivery,False
+O00471,C0308,2024-04-16,Fashion,19.83,2,Cash on delivery,False
+O00472,C0309,2025-07-05,Fashion,77.5,3,Card,False
+O00473,C0311,2025-12-02,Fashion,48.62,3,Cash on delivery,True
+O00474,C0312,2024-10-23,Beauty,18.67,1,Cash on delivery,False
+O00475,C0312,2024-09-16,Books,19.94,1,Cash on delivery,False
+O00476,C0312,2024-10-13,Fashion,27.01,1,Cash on delivery,False
+O00477,C0312,2024-12-08,Beauty,19.52,2,Cash on delivery,False
+O00478,C0312,2024-10-01,Electronics,94.7,3,Card,False
+O00479,C0313,2024-08-30,Electronics,72.9,2,Wallet,True
+O00480,C0313,2025-01-28,Electronics,108.91,1,Cash on delivery,False
+O00481,C0316,2025-10-09,Electronics,97.4,2,Cash on delivery,False
+O00482,C0316,2025-07-27,Books,23.87,3,Cash on delivery,False
+O00483,C0316,2025-07-27,Books,18.19,1,Cash on delivery,False
+O00484,C0316,2025-07-10,Beauty,26.59,2,Cash on delivery,False
+O00485,C0317,2024-11-19,Home,18.71,3,Cash on delivery,False
+O00486,C0318,2025-02-08,Electronics,71.73,1,Card,False
+O00487,C0318,2025-03-01,Books,7.36,2,Card,False
+O00488,C0319,2024-05-16,Home,17.33,3,Card,False
+O00489,C0320,2025-05-09,Electronics,104.49,1,Card,False
+O00490,C0320,2025-02-15,Electronics,41.42,1,Wallet,False
+O00491,C0322,2025-05-14,Fashion,27.9,2,Cash on delivery,False
+O00492,C0322,2024-09-27,Beauty,38.89,2,Cash on delivery,False
+O00493,C0322,2025-08-11,Electronics,25.61,2,Card,False
+O00494,C0322,2024-09-25,Books,4.22,2,Card,False
+O00495,C0323,2025-11-10,Fashion,49.28,1,Wallet,False
+O00496,C0323,2025-12-11,Fashion,20.74,3,Card,False
+O00497,C0324,2025-11-03,Home,16.72,3,Cash on delivery,False
+O00498,C0324,2025-11-10,Beauty,5.64,3,Wallet,False
+O00499,C0324,2025-08-20,Books,12.23,3,Cash on delivery,False
+O00500,C0325,2025-08-13,Books,17.65,3,Card,False
+O00501,C0326,2025-03-09,Books,22.54,1,Card,False
+O00502,C0326,2025-05-19,Books,14.69,2,Cash on delivery,False
+O00503,C0330,2025-11-06,Fashion,32.89,1,Cash on delivery,True
+O00504,C0330,2025-10-26,Electronics,44.95,3,Wallet,False
+O00505,C0331,2025-04-21,Electronics,21.75,1,Cash on delivery,False
+O00506,C0331,2025-08-16,Home,47.18,1,Card,False
+O00507,C0332,2024-07-06,Books,22.21,2,Card,False
+O00508,C0332,2024-05-30,Home,47.59,1,Cash on delivery,False
+O00509,C0332,2024-06-27,Home,42.97,2,Wallet,False
+O00510,C0333,2025-04-25,Home,38.78,1,Cash on delivery,False
+O00511,C0333,2025-03-04,Home,33.82,2,Card,False
+O00512,C0333,2025-05-27,Beauty,24.24,2,Cash on delivery,False
+O00513,C0333,2025-06-15,Electronics,97.74,3,Cash on delivery,False
+O00514,C0333,2025-04-11,Fashion,74.58,3,Card,False
+O00515,C0334,2025-03-13,Fashion,25.23,2,Card,False
+O00516,C0334,2024-12-10,Electronics,26.27,1,Cash on delivery,False
+O00517,C0334,2025-03-11,Home,19.87,2,Card,False
+O00518,C0335,2025-08-10,Electronics,23.42,3,Cash on delivery,False
+O00519,C0335,2025-05-17,Home,20.79,1,Card,False
+O00520,C0337,2024-09-27,Beauty,10.94,2,Cash on delivery,False
+O00521,C0337,2025-11-30,Home,23.42,2,Cash on delivery,False
+O00522,C0337,2025-04-13,Beauty,28.42,1,Card,False
+O00523,C0338,2024-11-29,Home,7.67,3,Card,False
+O00524,C0338,2025-04-10,Beauty,28.22,1,Cash on delivery,False
+O00525,C0340,2025-07-03,Books,15.94,1,Cash on delivery,False
+O00526,C0340,2025-06-18,Books,16.21,2,Wallet,False
+O00527,C0341,2025-02-13,Home,29.22,2,Cash on delivery,False
+O00528,C0342,2024-07-12,Electronics,72.29,1,Card,False
+O00529,C0342,2024-10-17,Electronics,106.37,3,Cash on delivery,False
+O00530,C0342,2024-06-16,Fashion,26.86,1,Card,False
+O00531,C0342,2024-07-06,Books,16.39,1,Card,False
+O00532,C0342,2024-07-05,Beauty,28.79,2,Cash on delivery,False
+O00533,C0343,2025-06-22,Beauty,11.12,2,Card,False
+O00534,C0346,2024-04-09,Home,16.13,2,Wallet,True
+O00535,C0346,2024-08-04,Books,4.85,2,Cash on delivery,True
+O00536,C0346,2024-03-29,Home,26.75,3,Card,False
+O00537,C0349,2024-03-17,Electronics,89.95,2,Card,False
+O00538,C0349,2024-08-23,Fashion,30.25,2,Cash on delivery,False
+O00539,C0349,2024-02-14,Electronics,115.77,1,Cash on delivery,True
+O00540,C0349,2024-09-04,Home,24.58,1,Card,False
+O00541,C0350,2025-09-08,Books,13.04,3,Card,False
+O00542,C0350,2025-09-09,Electronics,116.64,2,Cash on delivery,False
+O00543,C0351,2024-11-26,Fashion,58.37,3,Cash on delivery,False
+O00544,C0352,2024-11-17,Beauty,25.79,1,Wallet,False
+O00545,C0356,2025-10-06,Electronics,29.75,3,Wallet,False
+O00546,C0356,2025-12-28,Fashion,49.42,3,Cash on delivery,True
+O00547,C0356,2025-12-24,Fashion,18.18,2,Card,False
+O00548,C0356,2025-11-18,Electronics,56.69,3,Cash on delivery,False
+O00549,C0357,2025-05-28,Home,25.1,2,Cash on delivery,False
+O00550,C0357,2025-07-15,Electronics,12.69,1,Cash on delivery,False
+O00551,C0357,2025-09-01,Home,58.05,3,Cash on delivery,False
+O00552,C0357,2025-11-08,Electronics,113.9,2,Cash on delivery,False
+O00553,C0358,2025-11-09,Electronics,61.26,1,Cash on delivery,False
+O00554,C0358,2025-08-20,Fashion,18.3,1,Wallet,True
+O00555,C0358,2025-09-11,Home,6.29,1,Card,False
+O00556,C0358,2025-09-23,Fashion,79.74,2,Card,False
+O00557,C0358,2025-09-29,Electronics,42.74,1,Card,False
+O00558,C0359,2024-10-25,Beauty,25.94,3,Card,False
+O00559,C0359,2024-08-02,Home,46.72,1,Cash on delivery,False
+O00560,C0359,2024-09-21,Home,51.26,3,Card,False
+O00561,C0359,2024-07-30,Fashion,58.18,1,Card,True
+O00562,C0359,2024-06-10,Books,14.1,3,Cash on delivery,False
+O00563,C0360,2025-10-23,Books,21.67,1,Cash on delivery,False
+O00564,C0360,2025-12-10,Beauty,22.2,1,Card,False
+O00565,C0361,2025-11-28,Home,40.62,2,Wallet,False
+O00566,C0362,2025-06-10,Home,48.5,1,Cash on delivery,False
+O00567,C0362,2025-05-03,Home,7.98,3,Card,False
+O00568,C0362,2025-08-19,Electronics,117.8,3,Wallet,False
+O00569,C0364,2025-08-19,Books,19.91,3,Cash on delivery,False
+O00570,C0364,2025-10-29,Fashion,8.79,1,Wallet,False
+O00571,C0365,2025-11-12,Home,30.87,3,Card,False
+O00572,C0365,2025-09-29,Fashion,14.66,2,Card,False
+O00573,C0365,2025-11-28,Electronics,100.34,1,Cash on delivery,False
+O00574,C0365,2025-10-11,Fashion,13.02,2,Wallet,False
+O00575,C0366,2025-12-16,Home,16.41,2,Wallet,False
+O00576,C0366,2025-12-13,Beauty,36.44,1,Cash on delivery,False
+O00577,C0367,2025-05-24,Home,33.25,1,Wallet,False
+O00578,C0368,2025-07-27,Fashion,50.49,1,Cash on delivery,False
+O00579,C0368,2025-07-27,Fashion,36.88,3,Cash on delivery,False
+O00580,C0368,2025-07-25,Home,30.08,3,Card,False
+O00581,C0368,2025-09-07,Home,51.95,1,Card,False
+O00582,C0369,2025-10-09,Books,3.97,2,Wallet,False
+O00583,C0370,2024-09-06,Fashion,32.62,1,Card,False
+O00584,C0370,2024-08-06,Fashion,73.56,1,Cash on delivery,False
+O00585,C0372,2024-12-09,Beauty,37.68,2,Card,False
+O00586,C0372,2024-06-09,Home,57.25,2,Card,False
+O00587,C0372,2025-01-20,Home,19.76,1,Card,False
+O00588,C0372,2024-05-26,Books,12.27,2,Cash on delivery,False
+O00589,C0372,2024-05-12,Books,9.46,3,Card,False
+O00590,C0372,2024-05-12,Fashion,49.43,1,Card,False
+O00591,C0373,2024-01-28,Beauty,47.98,1,Cash on delivery,False
+O00592,C0373,2024-05-30,Electronics,98.74,1,Card,False
+O00593,C0373,2024-06-07,Beauty,7.39,2,Card,False
+O00594,C0376,2024-07-03,Electronics,78.98,2,Cash on delivery,False
+O00595,C0376,2025-02-17,Books,21.35,1,Cash on delivery,False
+O00596,C0376,2024-12-12,Electronics,118.99,2,Card,False
+O00597,C0377,2024-08-16,Beauty,33.76,3,Card,False
+O00598,C0377,2024-10-25,Beauty,35.07,3,Card,False
+O00599,C0378,2025-09-23,Fashion,36.46,3,Cash on delivery,False
+O00600,C0378,2025-07-07,Electronics,102.34,1,Cash on delivery,False
+O00601,C0378,2025-10-25,Home,39.73,2,Card,False
+O00602,C0379,2024-09-20,Fashion,37.32,2,Cash on delivery,False
+O00603,C0379,2025-02-08,Electronics,81.78,3,Wallet,False
+O00604,C0379,2024-07-08,Beauty,14.58,2,Card,False
+O00605,C0381,2024-05-30,Books,3.0,1,Card,False
+O00606,C0381,2024-11-01,Beauty,22.32,3,Wallet,True
+O00607,C0381,2024-07-10,Fashion,71.9,2,Card,False
+O00608,C0381,2024-05-14,Fashion,69.03,1,Wallet,False
+O00609,C0382,2025-12-05,Books,16.38,1,Card,False
+O00610,C0383,2025-03-21,Beauty,31.19,3,Cash on delivery,False
+O00611,C0384,2025-04-12,Home,33.18,1,Cash on delivery,False
+O00612,C0384,2024-11-20,Home,6.49,1,Card,False
+O00613,C0385,2024-07-14,Beauty,21.22,3,Card,False
+O00614,C0386,2024-09-05,Fashion,56.91,1,Cash on delivery,False
+O00615,C0386,2024-09-30,Beauty,21.93,1,Card,False
+O00616,C0386,2024-10-11,Electronics,37.54,3,Card,False
+O00617,C0386,2025-01-09,Fashion,15.86,2,Wallet,True
+O00618,C0387,2025-03-13,Home,41.06,3,Card,False
+O00619,C0387,2025-03-27,Electronics,62.07,3,Cash on delivery,False
+O00620,C0387,2025-08-23,Electronics,94.83,1,Cash on delivery,False
+O00621,C0387,2025-05-28,Home,30.56,3,Card,False
+O00622,C0388,2025-01-22,Home,7.96,3,Cash on delivery,False
+O00623,C0389,2024-05-09,Home,28.71,3,Cash on delivery,False
+O00624,C0389,2024-06-16,Books,17.88,2,Wallet,False
+O00625,C0389,2024-05-06,Fashion,71.56,3,Card,False
+O00626,C0389,2024-06-14,Books,10.4,2,Wallet,False
+O00627,C0390,2024-05-05,Electronics,11.97,1,Card,False
+O00628,C0390,2024-05-14,Fashion,39.38,3,Cash on delivery,False
+O00629,C0391,2025-05-28,Beauty,48.36,2,Cash on delivery,False
+O00630,C0394,2025-05-07,Fashion,78.88,1,Cash on delivery,False
+O00631,C0395,2025-03-16,Books,24.21,1,Cash on delivery,False
+O00632,C0395,2024-09-28,Beauty,35.08,2,Cash on delivery,False
+O00633,C0396,2025-05-03,Home,32.56,1,Card,False
+O00634,C0397,2025-11-01,Home,26.99,1,Card,False
+O00635,C0398,2025-09-03,Home,53.07,3,Cash on delivery,False
+O00636,C0398,2025-10-25,Electronics,22.4,2,Card,False
+O00637,C0399,2025-03-17,Electronics,119.78,2,Wallet,False
+O00638,C0400,2025-04-17,Home,56.53,1,Wallet,False
+O00639,C0401,2025-08-06,Fashion,45.93,3,Wallet,False
+O00640,C0402,2025-02-22,Home,36.52,3,Wallet,False
+O00641,C0402,2025-01-30,Home,52.79,2,Card,False
+O00642,C0402,2025-04-22,Books,14.83,1,Card,False
+O00643,C0402,2025-01-04,Home,25.67,3,Cash on delivery,False
+O00644,C0403,2025-07-15,Electronics,39.91,2,Cash on delivery,False
+O00645,C0403,2025-07-21,Books,3.0,3,Wallet,False
+O00646,C0403,2025-07-16,Fashion,47.83,2,Cash on delivery,False
+O00647,C0403,2025-11-11,Electronics,35.75,2,Card,False
+O00648,C0404,2024-08-11,Books,7.24,1,Card,False
+O00649,C0404,2024-07-01,Electronics,53.0,2,Card,False
+O00650,C0405,2025-04-28,Fashion,57.66,1,Card,False
+O00651,C0406,2024-07-31,Electronics,38.19,1,Cash on delivery,False
+O00652,C0406,2024-12-22,Electronics,113.43,1,Card,False
+O00653,C0406,2024-07-31,Beauty,47.6,1,Card,False
+O00654,C0407,2024-06-13,Books,18.86,2,Cash on delivery,False
+O00655,C0408,2025-11-13,Home,9.14,1,Wallet,False
+O00656,C0408,2025-09-12,Books,11.32,3,Cash on delivery,False
+O00657,C0409,2025-02-21,Books,6.79,2,Cash on delivery,False
+O00658,C0409,2025-02-18,Electronics,17.19,2,Wallet,False
+O00659,C0410,2025-03-23,Books,18.64,3,Wallet,False
+O00660,C0410,2024-11-25,Books,4.9,1,Card,True
+O00661,C0410,2024-11-24,Home,10.63,2,Wallet,False
+O00662,C0411,2024-04-11,Home,20.89,2,Card,False
+O00663,C0412,2025-02-25,Electronics,31.55,1,Card,False
+O00664,C0412,2024-10-24,Beauty,43.9,2,Card,False
+O00665,C0414,2025-07-31,Beauty,6.14,2,Cash on delivery,False
+O00666,C0414,2025-02-11,Beauty,30.51,3,Card,False
+O00667,C0414,2025-05-10,Home,20.69,3,Cash on delivery,False
+O00668,C0416,2025-12-17,Home,20.51,2,Cash on delivery,False
+O00669,C0416,2025-11-01,Books,10.25,2,Card,False
+O00670,C0417,2025-11-25,Home,20.29,3,Card,True
+O00671,C0418,2024-05-25,Fashion,42.29,3,Card,False
+O00672,C0418,2024-02-13,Home,36.91,3,Cash on delivery,False
+O00673,C0418,2024-10-30,Electronics,52.87,1,Card,False
+O00674,C0419,2024-08-20,Electronics,95.4,2,Cash on delivery,False
+O00675,C0420,2025-04-02,Fashion,37.13,2,Wallet,False
+O00676,C0421,2024-09-21,Home,52.75,3,Card,False
+O00677,C0421,2024-08-30,Home,36.49,1,Cash on delivery,False
+O00678,C0422,2025-11-06,Electronics,88.05,1,Cash on delivery,False
+O00679,C0423,2025-03-29,Home,28.94,3,Cash on delivery,False
+O00680,C0423,2025-03-05,Electronics,76.3,2,Card,False
+O00681,C0423,2025-01-26,Beauty,44.79,1,Cash on delivery,False
+O00682,C0423,2025-01-14,Electronics,90.22,3,Card,False
+O00683,C0424,2024-11-17,Books,21.47,2,Card,True
+O00684,C0425,2024-07-17,Beauty,39.3,1,Cash on delivery,False
+O00685,C0425,2024-07-22,Books,22.38,2,Cash on delivery,False
+O00686,C0425,2024-04-23,Fashion,30.76,2,Card,False
+O00687,C0426,2025-09-07,Fashion,60.09,2,Card,False
+O00688,C0426,2025-07-01,Beauty,46.49,3,Card,False
+O00689,C0426,2024-09-22,Books,20.25,2,Cash on delivery,False
+O00690,C0427,2025-07-14,Electronics,24.96,2,Cash on delivery,False
+O00691,C0427,2025-03-25,Home,21.5,1,Card,True
+O00692,C0429,2025-11-08,Beauty,8.46,1,Cash on delivery,False
+O00693,C0430,2024-09-29,Home,7.88,2,Card,False
+O00694,C0430,2024-12-03,Beauty,6.46,2,Cash on delivery,False
+O00695,C0431,2024-09-22,Fashion,39.24,1,Cash on delivery,False
+O00696,C0432,2025-07-27,Home,34.34,1,Card,False
+O00697,C0432,2025-05-01,Books,12.15,1,Cash on delivery,False
+O00698,C0433,2025-09-07,Electronics,22.1,3,Cash on delivery,False
+O00699,C0433,2025-11-03,Books,7.18,3,Card,False
+O00700,C0434,2024-12-07,Electronics,95.28,1,Card,False
+O00701,C0434,2025-01-04,Home,12.25,3,Wallet,False
+O00702,C0435,2025-07-19,Beauty,33.78,1,Card,False
+O00703,C0437,2025-04-15,Fashion,14.24,3,Card,False
+O00704,C0437,2024-10-07,Home,6.63,2,Card,True
+O00705,C0437,2024-06-02,Home,23.36,2,Cash on delivery,False
+O00706,C0437,2024-08-28,Books,18.87,2,Cash on delivery,False
+O00707,C0442,2025-02-28,Home,41.64,2,Cash on delivery,False
+O00708,C0442,2024-12-26,Fashion,45.83,3,Wallet,False
+O00709,C0442,2024-12-24,Home,41.09,2,Wallet,False
+O00710,C0442,2025-01-17,Beauty,41.4,3,Cash on delivery,False
+O00711,C0443,2024-06-10,Books,17.66,3,Wallet,False
+O00712,C0444,2025-03-29,Electronics,19.54,1,Card,False
+O00713,C0445,2025-04-17,Electronics,116.95,2,Cash on delivery,False
+O00714,C0445,2025-03-17,Fashion,16.78,2,Wallet,False
+O00715,C0445,2025-02-24,Books,15.78,1,Cash on delivery,False
+O00716,C0445,2025-03-02,Home,8.78,3,Cash on delivery,False
+O00717,C0445,2025-06-02,Books,22.89,3,Card,False
+O00718,C0447,2025-05-19,Home,23.96,3,Cash on delivery,False
+O00719,C0447,2025-04-24,Electronics,59.84,3,Wallet,False
+O00720,C0447,2025-09-07,Beauty,24.22,3,Wallet,False
+O00721,C0447,2025-04-22,Electronics,54.93,2,Cash on delivery,False
+O00722,C0448,2024-11-03,Home,33.06,1,Card,False
+O00723,C0448,2025-05-11,Electronics,11.19,3,Cash on delivery,False
+O00724,C0448,2024-12-06,Fashion,36.84,2,Card,True
+O00725,C0448,2024-11-30,Electronics,104.4,1,Card,False
+O00726,C0450,2025-10-26,Fashion,48.92,2,Cash on delivery,False
+O00727,C0450,2025-08-20,Home,23.6,2,Card,False
+O00728,C0450,2025-12-09,Beauty,33.67,3,Card,False
+O00729,C0451,2024-04-06,Home,12.77,2,Cash on delivery,False
+O00730,C0452,2024-12-26,Beauty,30.69,1,Cash on delivery,False
+O00731,C0452,2025-03-05,Beauty,5.49,3,Cash on delivery,False
+O00732,C0452,2025-07-04,Fashion,45.6,2,Card,False
+O00733,C0453,2025-06-02,Home,48.12,3,Cash on delivery,False
+O00734,C0453,2025-06-28,Home,27.73,1,Card,False
+O00735,C0453,2025-10-26,Fashion,45.54,3,Cash on delivery,False
+O00736,C0454,2024-11-20,Fashion,51.12,3,Card,False
+O00737,C0454,2024-07-11,Home,22.45,2,Wallet,False
+O00738,C0454,2024-04-12,Home,21.13,3,Cash on delivery,False
+O00739,C0455,2025-06-07,Fashion,29.99,3,Card,False
+O00740,C0456,2025-12-01,Electronics,109.79,1,Wallet,False
+O00741,C0457,2025-08-07,Fashion,35.13,2,Card,False
+O00742,C0458,2025-11-04,Fashion,53.86,1,Cash on delivery,False
+O00743,C0459,2025-08-01,Fashion,32.67,2,Card,False
+O00744,C0459,2025-09-13,Beauty,18.33,2,Cash on delivery,False
+O00745,C0460,2024-09-23,Electronics,75.84,1,Cash on delivery,False
+O00746,C0461,2025-07-24,Fashion,61.25,1,Wallet,False
+O00747,C0461,2024-08-28,Books,14.43,2,Cash on delivery,False
+O00748,C0461,2024-10-09,Electronics,109.29,3,Card,False
+O00749,C0462,2024-03-19,Fashion,73.52,1,Card,False
+O00750,C0463,2025-07-08,Electronics,95.06,1,Card,False
+O00751,C0463,2025-07-22,Home,32.62,1,Card,False
+O00752,C0464,2024-09-15,Beauty,39.01,1,Cash on delivery,False
+O00753,C0464,2025-01-08,Electronics,24.15,2,Card,False
+O00754,C0464,2024-10-23,Beauty,37.89,2,Cash on delivery,False
+O00755,C0464,2024-09-12,Fashion,38.3,1,Card,False
+O00756,C0465,2025-12-17,Fashion,73.49,3,Card,False
+O00757,C0465,2025-11-10,Fashion,78.79,2,Cash on delivery,False
+O00758,C0465,2025-12-10,Books,12.91,3,Card,False
+O00759,C0465,2025-11-08,Home,39.05,3,Card,False
+O00760,C0466,2025-04-27,Fashion,38.7,3,Cash on delivery,False
+O00761,C0467,2025-10-19,Books,10.6,1,Card,False
+O00762,C0468,2024-05-21,Electronics,43.16,3,Cash on delivery,False
+O00763,C0468,2025-04-04,Books,12.31,2,Card,True
+O00764,C0468,2024-11-30,Beauty,7.15,1,Cash on delivery,False
+O00765,C0469,2024-08-03,Fashion,32.97,2,Cash on delivery,True
+O00766,C0469,2024-07-21,Fashion,59.23,2,Card,True
+O00767,C0469,2025-02-26,Home,38.27,1,Card,False
+O00768,C0470,2024-10-17,Fashion,58.14,1,Card,True
+O00769,C0470,2025-02-21,Fashion,79.78,2,Card,False
+O00770,C0472,2025-03-25,Electronics,113.87,2,Card,False
+O00771,C0473,2025-08-10,Electronics,48.99,3,Card,False
+O00772,C0473,2025-10-11,Fashion,24.04,1,Card,False
+O00773,C0473,2025-04-23,Electronics,88.81,1,Cash on delivery,False
+O00774,C0474,2025-06-25,Fashion,76.09,1,Card,False
+O00775,C0475,2024-07-19,Beauty,43.51,2,Cash on delivery,False
+O00776,C0475,2025-04-09,Electronics,51.38,1,Card,False
+O00777,C0476,2024-05-02,Beauty,15.78,2,Card,False
+O00778,C0476,2024-04-28,Books,5.47,3,Card,False
+O00779,C0477,2025-02-17,Beauty,48.74,1,Cash on delivery,False
+O00780,C0481,2024-11-01,Home,14.49,3,Card,False
+O00781,C0482,2024-04-29,Books,19.34,1,Card,False
+O00782,C0483,2024-11-21,Electronics,72.96,3,Wallet,False
+O00783,C0483,2025-04-19,Home,6.85,3,Card,False
+O00784,C0484,2025-09-12,Beauty,27.44,2,Card,False
+O00785,C0484,2025-09-19,Fashion,40.03,1,Card,False
+O00786,C0485,2024-12-11,Books,12.08,1,Cash on delivery,False
+O00787,C0486,2025-12-10,Fashion,23.64,3,Card,False
+O00788,C0487,2025-10-02,Home,55.43,2,Card,False
+O00789,C0487,2025-04-08,Books,4.88,3,Card,False
+O00790,C0487,2025-04-23,Electronics,105.71,3,Cash on delivery,False
+O00791,C0488,2025-02-23,Beauty,43.06,3,Wallet,True
+O00792,C0489,2024-08-14,Home,31.68,1,Cash on delivery,False
+O00793,C0489,2024-03-13,Fashion,21.72,1,Card,False
+O00794,C0490,2025-02-20,Fashion,76.71,1,Cash on delivery,False
+O00795,C0490,2025-03-10,Fashion,72.91,3,Cash on delivery,False
+O00796,C0491,2024-09-28,Fashion,20.04,1,Card,False
+O00797,C0492,2025-11-02,Home,25.64,1,Cash on delivery,False
+O00798,C0492,2025-10-11,Beauty,48.43,1,Cash on delivery,False
+O00799,C0493,2024-11-23,Electronics,81.55,3,Cash on delivery,False
+O00800,C0493,2024-08-26,Home,46.76,2,Card,False
+O00801,C0493,2025-04-07,Beauty,16.34,2,Card,False
+O00802,C0495,2025-11-08,Home,18.01,1,Cash on delivery,False
+O00803,C0495,2025-06-03,Electronics,65.9,1,Card,False
+O00804,C0495,2025-05-16,Home,40.75,1,Card,False
+O00805,C0496,2025-08-16,Electronics,68.55,3,Card,False
+O00806,C0496,2025-08-24,Electronics,11.42,2,Card,False
+O00807,C0496,2025-10-10,Fashion,24.23,1,Card,False
+O00808,C0496,2025-05-07,Electronics,73.8,2,Card,True
+O00809,C0496,2025-05-03,Fashion,72.59,2,Cash on delivery,False
+O00810,C0497,2025-09-25,Books,22.08,1,Card,False
+O00811,C0497,2025-10-21,Electronics,116.45,1,Card,False
+O00812,C0498,2025-02-15,Books,15.26,1,Wallet,False
+O00813,C0498,2025-03-21,Fashion,63.87,3,Cash on delivery,False
+O00814,C0498,2025-02-03,Electronics,104.16,3,Cash on delivery,True
+O00815,C0499,2024-10-30,Beauty,33.95,1,Card,False
+O00816,C0499,2025-02-20,Books,11.48,2,Card,False
+O00817,C0499,2025-03-06,Fashion,10.47,3,Cash on delivery,False
+O00818,C0499,2024-12-11,Books,6.94,1,Cash on delivery,False
+O00819,C0499,2024-12-29,Electronics,52.13,2,Cash on delivery,False
+O00820,C0500,2024-09-02,Home,36.68,2,Card,False
+O00821,C0500,2024-08-24,Home,36.03,1,Wallet,False
+O00822,C0500,2024-09-19,Electronics,79.57,3,Cash on delivery,False
+O00823,C0501,2024-10-14,Books,15.74,2,Card,False
+O00824,C0501,2024-09-29,Beauty,31.06,3,Card,False
+O00825,C0501,2024-12-28,Fashion,43.12,2,Wallet,False
+O00826,C0502,2025-08-15,Fashion,25.71,1,Card,False
+O00827,C0502,2025-09-14,Home,57.47,2,Card,False
+O00828,C0502,2025-04-12,Electronics,71.91,3,Wallet,False
+O00829,C0502,2025-06-16,Electronics,19.67,1,Cash on delivery,False
+O00830,C0504,2025-03-30,Home,40.21,2,Cash on delivery,False
+O00831,C0505,2024-07-27,Books,11.1,3,Card,False
+O00832,C0505,2024-06-20,Beauty,25.01,3,Card,False
+O00833,C0505,2024-06-01,Electronics,103.2,2,Card,False
+O00834,C0506,2025-07-08,Electronics,32.57,2,Card,False
+O00835,C0507,2024-07-17,Beauty,36.44,3,Card,False
+O00836,C0507,2025-03-02,Books,13.87,1,Card,False
+O00837,C0508,2024-06-04,Home,14.85,3,Cash on delivery,False
+O00838,C0510,2025-12-24,Fashion,58.87,1,Wallet,True
+O00839,C0510,2025-09-18,Books,17.19,2,Cash on delivery,False
+O00840,C0510,2025-12-22,Fashion,49.41,2,Cash on delivery,True
+O00841,C0512,2025-05-21,Electronics,51.46,1,Card,False
+O00842,C0513,2024-06-16,Home,8.34,2,Cash on delivery,False
+O00843,C0513,2024-06-10,Home,52.53,1,Card,False
+O00844,C0515,2025-08-09,Home,48.32,2,Card,False
+O00845,C0515,2025-10-30,Books,5.68,3,Card,False
+O00846,C0517,2025-02-23,Home,44.59,1,Cash on delivery,False
+O00847,C0519,2024-11-02,Books,10.39,1,Card,False
+O00848,C0519,2024-08-10,Fashion,44.81,1,Cash on delivery,False
+O00849,C0520,2024-11-12,Fashion,35.91,2,Cash on delivery,False
+O00850,C0520,2024-07-31,Fashion,16.01,3,Cash on delivery,False
+O00851,C0520,2025-12-26,Books,5.5,3,Cash on delivery,False
+O00852,C0521,2024-07-09,Fashion,57.08,1,Wallet,False
+O00853,C0521,2024-03-24,Beauty,11.8,1,Wallet,False
+O00854,C0521,2024-07-23,Electronics,117.79,2,Cash on delivery,False
+O00855,C0523,2025-07-29,Home,21.9,3,Card,False
+O00856,C0524,2025-10-29,Beauty,40.14,3,Cash on delivery,False
+O00857,C0525,2024-07-28,Home,30.22,3,Cash on delivery,True
+O00858,C0526,2025-04-24,Books,4.13,2,Card,False
+O00859,C0526,2025-09-30,Beauty,20.4,2,Card,False
+O00860,C0527,2024-09-26,Fashion,17.85,1,Card,False
+O00861,C0529,2024-04-19,Fashion,69.92,3,Wallet,True
+O00862,C0529,2024-04-06,Beauty,28.07,1,Card,False
+O00863,C0530,2025-06-15,Home,28.69,3,Card,False
+O00864,C0530,2025-12-17,Beauty,12.06,1,Cash on delivery,False
+O00865,C0530,2025-04-09,Home,42.72,3,Card,False
+O00866,C0530,2025-08-14,Fashion,35.93,3,Cash on delivery,True
+O00867,C0530,2025-09-28,Home,51.73,3,Cash on delivery,False
+O00868,C0530,2025-07-17,Electronics,56.98,3,Cash on delivery,False
+O00869,C0530,2025-11-30,Fashion,56.06,3,Card,False
+O00870,C0532,2025-09-18,Beauty,10.92,3,Cash on delivery,False
+O00871,C0532,2025-10-22,Fashion,53.61,2,Card,False
+O00872,C0532,2025-08-20,Beauty,8.82,1,Card,False
+O00873,C0532,2025-10-07,Home,46.4,2,Card,False
+O00874,C0533,2025-10-24,Home,46.52,3,Card,False
+O00875,C0535,2024-11-03,Beauty,32.95,1,Card,True
+O00876,C0535,2024-08-15,Home,24.23,1,Card,False
+O00877,C0539,2025-08-06,Electronics,53.8,3,Cash on delivery,False
+O00878,C0541,2025-04-21,Fashion,52.81,3,Card,False
+O00879,C0541,2025-04-17,Fashion,62.69,1,Card,False
+O00880,C0542,2025-12-25,Beauty,46.01,3,Cash on delivery,False
+O00881,C0542,2025-12-01,Electronics,17.88,1,Cash on delivery,False
+O00882,C0543,2024-05-12,Fashion,79.6,3,Cash on delivery,False
+O00883,C0543,2024-06-12,Home,47.89,1,Card,False
+O00884,C0543,2024-07-03,Beauty,39.77,2,Cash on delivery,False
+O00885,C0544,2024-02-14,Books,22.37,3,Cash on delivery,False
+O00886,C0544,2024-01-30,Fashion,25.58,2,Card,False
+O00887,C0545,2024-11-25,Electronics,96.28,1,Card,False
+O00888,C0546,2024-10-03,Beauty,45.38,3,Cash on delivery,False
+O00889,C0546,2024-10-29,Fashion,34.18,1,Card,False
+O00890,C0547,2025-09-26,Electronics,104.55,1,Cash on delivery,False
+O00891,C0547,2025-09-22,Electronics,45.19,2,Card,False
+O00892,C0547,2025-11-16,Electronics,36.31,3,Cash on delivery,False
+O00893,C0548,2025-12-06,Fashion,31.89,3,Card,False
+O00894,C0549,2024-10-30,Fashion,48.87,3,Card,False
+O00895,C0550,2024-08-09,Beauty,18.39,1,Card,False
+O00896,C0550,2024-09-08,Fashion,34.97,3,Cash on delivery,False
+O00897,C0551,2025-09-20,Electronics,51.72,2,Wallet,False
+O00898,C0551,2025-06-22,Books,4.04,3,Card,False
+O00899,C0552,2025-10-11,Beauty,27.23,2,Cash on delivery,False
+O00900,C0552,2025-01-08,Electronics,32.52,3,Card,False
+O00901,C0552,2025-01-10,Electronics,27.93,2,Card,False
+O00902,C0552,2024-12-03,Electronics,23.19,2,Cash on delivery,False
+O00903,C0553,2024-10-11,Fashion,79.18,2,Wallet,False
+O00904,C0553,2024-09-04,Fashion,52.28,2,Wallet,False
+O00905,C0553,2024-10-30,Electronics,36.23,1,Cash on delivery,False
+O00906,C0554,2025-04-18,Home,50.38,2,Wallet,False
+O00907,C0554,2025-05-15,Books,6.44,1,Cash on delivery,False
+O00908,C0555,2025-12-23,Fashion,14.29,2,Card,False
+O00909,C0556,2024-03-14,Fashion,16.6,2,Card,False
+O00910,C0556,2024-02-27,Home,14.02,1,Wallet,False
+O00911,C0556,2024-02-19,Fashion,59.5,2,Card,False
+O00912,C0556,2024-03-28,Fashion,52.98,3,Wallet,False
+O00913,C0556,2024-02-19,Home,56.95,3,Card,False
+O00914,C0558,2025-01-18,Home,6.67,1,Cash on delivery,False
+O00915,C0558,2025-01-25,Beauty,38.04,1,Card,False
+O00916,C0558,2025-08-09,Fashion,66.07,3,Card,False
+O00917,C0560,2025-09-02,Fashion,26.49,3,Card,False
+O00918,C0561,2025-08-04,Electronics,101.86,3,Cash on delivery,False
+O00919,C0562,2024-11-19,Fashion,43.98,1,Cash on delivery,False
+O00920,C0562,2024-11-06,Electronics,104.74,3,Wallet,False
+O00921,C0563,2024-10-01,Home,12.47,3,Card,False
+O00922,C0564,2025-05-26,Electronics,106.15,1,Cash on delivery,False
+O00923,C0564,2025-09-24,Home,52.76,1,Card,False
+O00924,C0565,2024-03-17,Home,52.31,3,Card,False
+O00925,C0565,2025-02-10,Fashion,47.51,1,Wallet,True
+O00926,C0565,2024-10-17,Home,27.93,2,Wallet,False
+O00927,C0565,2024-03-13,Fashion,60.53,2,Cash on delivery,False
+O00928,C0567,2025-01-22,Fashion,35.71,1,Wallet,False
+O00929,C0569,2025-08-05,Home,56.29,1,Cash on delivery,False
+O00930,C0569,2025-08-17,Electronics,119.89,2,Cash on delivery,False
+O00931,C0569,2025-11-20,Electronics,81.29,3,Card,False
+O00932,C0569,2025-07-11,Fashion,61.78,3,Wallet,False
+O00933,C0569,2025-07-03,Fashion,68.23,3,Cash on delivery,False
+O00934,C0570,2025-12-09,Beauty,49.85,3,Card,False
+O00935,C0570,2025-08-06,Electronics,91.89,1,Wallet,False
+O00936,C0571,2024-05-16,Electronics,41.51,1,Card,False
+O00937,C0571,2025-01-15,Beauty,5.21,1,Cash on delivery,False
+O00938,C0571,2024-11-09,Electronics,42.76,3,Card,False
+O00939,C0573,2024-08-18,Beauty,6.82,1,Cash on delivery,True
+O00940,C0573,2024-07-07,Electronics,25.63,1,Cash on delivery,False
+O00941,C0573,2025-03-04,Home,48.32,3,Card,False
+O00942,C0574,2025-08-25,Fashion,17.95,2,Wallet,False
+O00943,C0574,2025-12-19,Books,17.91,3,Cash on delivery,False
+O00944,C0574,2025-07-21,Electronics,111.23,2,Cash on delivery,False
+O00945,C0575,2025-03-06,Home,59.87,2,Cash on delivery,False
+O00946,C0575,2025-01-20,Electronics,25.61,3,Card,False
+O00947,C0576,2024-06-22,Home,7.44,1,Card,False
+O00948,C0576,2024-06-26,Books,11.67,2,Cash on delivery,False
+O00949,C0576,2025-12-19,Electronics,27.6,1,Card,False
+O00950,C0577,2025-08-06,Electronics,74.97,1,Card,False
+O00951,C0577,2025-07-17,Electronics,78.24,1,Card,False
+O00952,C0578,2025-04-22,Home,22.08,1,Cash on delivery,False
+O00953,C0579,2025-12-23,Beauty,9.06,3,Card,False
+O00954,C0580,2025-07-30,Beauty,25.7,3,Wallet,False
+O00955,C0581,2024-08-19,Electronics,98.65,1,Card,False
+O00956,C0581,2024-07-15,Books,12.8,1,Cash on delivery,False
+O00957,C0581,2024-07-16,Books,20.81,3,Cash on delivery,False
+O00958,C0581,2024-06-04,Electronics,68.77,3,Wallet,False
+O00959,C0583,2024-07-21,Books,11.71,2,Card,False
+O00960,C0584,2024-04-30,Fashion,76.82,3,Card,True
+O00961,C0584,2024-03-11,Fashion,33.17,3,Card,False
+O00962,C0585,2025-08-16,Electronics,32.14,2,Card,False
+O00963,C0586,2025-03-09,Electronics,108.13,2,Cash on delivery,False
+O00964,C0586,2024-11-30,Electronics,100.66,2,Cash on delivery,False
+O00965,C0586,2024-12-06,Fashion,48.69,1,Card,False
+O00966,C0587,2025-07-11,Electronics,102.73,1,Cash on delivery,False
+O00967,C0588,2024-07-11,Fashion,18.41,3,Card,False
+O00968,C0588,2024-07-24,Books,9.74,1,Cash on delivery,False
+O00969,C0590,2024-12-30,Fashion,62.84,2,Card,False
+O00970,C0592,2025-04-16,Fashion,20.33,3,Card,False
+O00971,C0593,2025-11-13,Books,19.17,2,Card,False
+O00972,C0594,2025-12-17,Electronics,40.44,1,Cash on delivery,False
+O00973,C0594,2025-08-05,Fashion,74.85,1,Cash on delivery,False
+O00974,C0594,2025-08-12,Home,54.39,2,Cash on delivery,False
+O00975,C0594,2025-09-15,Electronics,97.46,3,Cash on delivery,False
+O00976,C0595,2025-11-30,Electronics,11.64,2,Wallet,False
+O00977,C0596,2024-06-20,Fashion,27.97,1,Cash on delivery,True
+O00978,C0597,2025-08-17,Fashion,37.11,3,Cash on delivery,False
+O00979,C0597,2025-06-30,Home,44.78,1,Wallet,False
+O00980,C0597,2025-11-14,Home,29.72,2,Card,False
+O00981,C0599,2025-01-25,Home,15.7,3,Card,False
+O00982,C0599,2025-04-10,Fashion,32.84,1,Cash on delivery,False
+O00983,C0602,2024-09-29,Electronics,66.08,3,Card,False
+O00984,C0602,2024-11-29,Fashion,57.1,2,Cash on delivery,True
+O00985,C0605,2025-12-21,Electronics,67.34,1,Card,False
+O00986,C0606,2025-03-08,Books,14.76,3,Cash on delivery,False
+O00987,C0606,2025-05-10,Home,41.34,3,Card,False
+O00988,C0608,2024-08-31,Books,3.08,3,Card,False
+O00989,C0608,2024-10-17,Home,56.96,1,Card,False
+O00990,C0609,2025-08-10,Electronics,56.93,1,Card,False
+O00991,C0609,2025-05-19,Fashion,40.59,2,Card,False
+O00992,C0613,2025-02-23,Fashion,46.0,3,Wallet,True
+O00993,C0613,2025-02-15,Electronics,110.48,2,Card,False
+O00994,C0613,2025-01-05,Home,31.87,1,Cash on delivery,False
+O00995,C0613,2025-01-03,Home,40.14,1,Card,False
+O00996,C0614,2024-10-14,Electronics,24.71,3,Card,False
+O00997,C0614,2025-01-18,Electronics,49.23,1,Cash on delivery,False
+O00998,C0615,2024-11-04,Books,24.16,3,Cash on delivery,False
+O00999,C0616,2025-01-23,Fashion,36.47,1,Card,False
+O01000,C0616,2024-12-13,Fashion,42.74,1,Card,True
+O01001,C0616,2024-12-25,Home,19.98,3,Card,False
+O01002,C0617,2024-05-13,Home,12.84,1,Cash on delivery,False
+O01003,C0617,2024-01-24,Home,53.49,3,Wallet,False
+O01004,C0618,2024-10-05,Fashion,42.49,1,Cash on delivery,False
+O01005,C0618,2025-09-06,Fashion,51.97,3,Card,False
+O01006,C0618,2025-03-05,Fashion,60.65,1,Cash on delivery,False
+O01007,C0618,2025-02-17,Electronics,35.06,1,Cash on delivery,False
+O01008,C0619,2025-08-27,Beauty,30.19,2,Card,False
+O01009,C0621,2025-10-15,Books,8.18,3,Wallet,False
+O01010,C0623,2024-11-03,Electronics,34.3,2,Cash on delivery,False
+O01011,C0625,2025-02-01,Fashion,40.13,1,Card,False
+O01012,C0626,2024-01-15,Home,16.9,3,Card,False
+O01013,C0628,2025-12-01,Electronics,73.31,1,Cash on delivery,False
+O01014,C0629,2024-09-27,Books,13.57,3,Card,False
+O01015,C0629,2025-02-20,Fashion,13.13,1,Wallet,True
+O01016,C0629,2025-09-12,Fashion,57.79,1,Card,False
+O01017,C0630,2024-02-07,Home,44.68,3,Card,False
+O01018,C0630,2024-06-11,Electronics,26.45,2,Wallet,False
+O01019,C0633,2025-12-27,Home,10.75,2,Cash on delivery,False
+O01020,C0633,2025-12-31,Home,27.47,1,Card,False
+O01021,C0633,2025-10-30,Fashion,15.57,3,Cash on delivery,False
+O01022,C0634,2025-02-12,Home,40.62,3,Wallet,False
+O01023,C0636,2025-07-23,Fashion,39.69,1,Wallet,False
+O01024,C0636,2025-09-03,Electronics,73.44,1,Card,False
+O01025,C0636,2025-07-28,Fashion,48.3,1,Cash on delivery,False
+O01026,C0636,2025-10-01,Fashion,31.31,3,Wallet,False
+O01027,C0637,2024-05-07,Books,6.07,1,Cash on delivery,False
+O01028,C0637,2024-04-11,Beauty,31.84,3,Cash on delivery,False
+O01029,C0638,2024-07-21,Beauty,33.43,2,Card,False
+O01030,C0638,2024-04-07,Home,42.54,2,Cash on delivery,False
+O01031,C0639,2025-07-06,Books,6.36,2,Cash on delivery,False
+O01032,C0640,2025-11-05,Fashion,57.06,2,Cash on delivery,False
+O01033,C0640,2025-12-31,Electronics,84.06,2,Wallet,False
+O01034,C0640,2025-10-29,Electronics,46.24,1,Card,False
+O01035,C0641,2025-12-17,Electronics,91.67,3,Cash on delivery,False
+O01036,C0642,2025-04-21,Books,5.43,1,Wallet,False
+O01037,C0643,2024-05-22,Books,21.99,3,Cash on delivery,False
+O01038,C0643,2024-05-26,Beauty,35.41,1,Card,False
+O01039,C0650,2025-03-05,Books,3.15,1,Cash on delivery,False
+O01040,C0651,2025-02-27,Fashion,34.13,3,Card,True
+O01041,C0651,2024-07-16,Beauty,29.81,3,Card,False
+O01042,C0651,2024-04-24,Books,11.08,3,Card,True
+O01043,C0651,2024-05-17,Books,24.49,3,Wallet,False
+O01044,C0651,2024-11-11,Books,10.7,2,Cash on delivery,False
+O01045,C0651,2024-05-18,Home,38.03,2,Card,False
+O01046,C0652,2024-11-10,Fashion,14.66,1,Cash on delivery,False
+O01047,C0652,2025-03-24,Books,4.06,2,Cash on delivery,False
+O01048,C0652,2025-03-06,Beauty,29.35,2,Card,False
+O01049,C0652,2025-10-25,Electronics,49.47,3,Card,False
+O01050,C0653,2024-06-15,Home,38.37,3,Card,False
+O01051,C0654,2025-07-06,Books,12.6,1,Card,False
+O01052,C0654,2025-05-14,Beauty,48.62,2,Cash on delivery,False
+O01053,C0655,2025-11-28,Electronics,50.85,2,Cash on delivery,False
+O01054,C0655,2025-12-25,Books,10.83,1,Card,False
+O01055,C0655,2025-11-24,Beauty,34.03,1,Cash on delivery,False
+O01056,C0658,2024-06-01,Home,8.91,2,Card,False
+O01057,C0659,2024-06-09,Beauty,11.01,1,Card,False
+O01058,C0659,2024-08-16,Fashion,68.35,3,Cash on delivery,True
+O01059,C0659,2024-05-17,Home,9.23,3,Cash on delivery,False
+O01060,C0660,2025-10-09,Electronics,14.39,2,Cash on delivery,False
+O01061,C0662,2025-12-12,Fashion,54.08,2,Wallet,False
+O01062,C0666,2025-09-09,Fashion,58.3,2,Card,False
+O01063,C0668,2024-12-29,Fashion,13.31,2,Cash on delivery,False
+O01064,C0668,2025-01-25,Home,17.09,1,Cash on delivery,False
+O01065,C0669,2025-11-24,Fashion,59.79,3,Card,False
+O01066,C0670,2025-10-29,Electronics,98.53,3,Cash on delivery,False
+O01067,C0670,2025-08-26,Fashion,71.83,1,Cash on delivery,False
+O01068,C0670,2025-09-17,Beauty,39.1,1,Card,False
+O01069,C0671,2024-10-22,Books,8.64,2,Cash on delivery,False
+O01070,C0671,2024-11-01,Fashion,71.23,1,Cash on delivery,False
+O01071,C0671,2025-08-20,Electronics,71.66,1,Card,False
+O01072,C0671,2024-06-29,Home,47.89,2,Card,False
+O01073,C0673,2025-12-26,Electronics,103.73,3,Card,False
+O01074,C0675,2025-08-29,Beauty,35.36,2,Cash on delivery,False
+O01075,C0675,2024-04-09,Fashion,41.25,2,Cash on delivery,False
+O01076,C0676,2024-08-21,Electronics,109.86,1,Cash on delivery,False
+O01077,C0678,2024-09-20,Electronics,13.86,2,Card,False
+O01078,C0678,2024-08-14,Fashion,65.05,1,Card,False
+O01079,C0678,2024-05-04,Home,56.46,2,Cash on delivery,False
+O01080,C0679,2024-03-05,Fashion,72.03,3,Cash on delivery,False
+O01081,C0679,2024-02-19,Electronics,52.04,2,Cash on delivery,False
+O01082,C0680,2024-05-24,Books,20.74,3,Card,False
+O01083,C0680,2024-07-06,Home,29.25,2,Wallet,False
+O01084,C0681,2024-11-20,Electronics,88.81,3,Card,False
+O01085,C0682,2024-11-28,Electronics,63.93,3,Card,False
+O01086,C0682,2025-02-02,Electronics,99.36,3,Card,False
+O01087,C0683,2025-10-23,Electronics,115.04,1,Card,False
+O01088,C0683,2025-02-20,Electronics,63.16,1,Card,False
+O01089,C0683,2025-03-16,Fashion,18.37,1,Card,False
+O01090,C0684,2025-03-07,Beauty,11.24,3,Card,False
+O01091,C0684,2024-11-09,Fashion,79.92,2,Wallet,False
+O01092,C0685,2025-05-21,Beauty,45.89,1,Cash on delivery,False
+O01093,C0686,2025-11-13,Home,56.63,2,Cash on delivery,False
+O01094,C0686,2024-07-03,Electronics,48.96,2,Cash on delivery,False
+O01095,C0688,2025-12-03,Fashion,29.78,3,Cash on delivery,False
+O01096,C0688,2025-08-16,Beauty,40.04,1,Card,False
+O01097,C0688,2025-06-21,Fashion,51.44,1,Wallet,False
+O01098,C0689,2024-02-29,Home,53.0,3,Card,False
+O01099,C0691,2025-12-07,Books,22.77,2,Wallet,False
+O01100,C0692,2024-08-31,Books,24.35,2,Card,False
+O01101,C0693,2025-11-09,Fashion,39.42,2,Card,False
+O01102,C0693,2025-09-22,Home,49.21,3,Cash on delivery,False
+O01103,C0694,2024-09-01,Electronics,105.44,2,Wallet,False
+O01104,C0696,2025-07-11,Home,54.71,1,Card,False
+O01105,C0696,2025-04-07,Home,44.27,1,Wallet,False
+O01106,C0697,2024-08-16,Electronics,111.64,2,Cash on delivery,False
+O01107,C0698,2024-04-25,Beauty,22.45,1,Card,False
+O01108,C0699,2024-10-18,Electronics,87.42,3,Card,False
+O01109,C0700,2025-10-01,Books,20.96,1,Card,False
+O01110,C0700,2025-07-19,Electronics,36.24,1,Wallet,False
+O01111,C0700,2025-07-19,Electronics,13.51,3,Card,False
+O01112,C0700,2025-08-02,Fashion,52.08,1,Cash on delivery,False
+O01113,C0700,2025-06-25,Beauty,45.9,2,Card,False
+O01114,C0702,2025-08-20,Fashion,27.89,2,Card,False
+O01115,C0702,2025-03-09,Electronics,92.13,2,Card,False
+O01116,C0703,2024-09-14,Home,40.64,3,Card,False
+O01117,C0703,2025-01-28,Home,57.55,2,Cash on delivery,False
+O01118,C0705,2024-04-09,Fashion,51.65,3,Card,False
+O01119,C0705,2024-03-10,Beauty,49.72,3,Cash on delivery,False
+O01120,C0705,2024-02-13,Home,56.73,3,Card,False
+O01121,C0705,2024-04-18,Beauty,49.42,2,Cash on delivery,False
+O01122,C0705,2024-03-18,Books,17.21,1,Cash on delivery,False
+O01123,C0707,2025-02-04,Beauty,24.08,1,Card,False
+O01124,C0708,2025-09-03,Beauty,8.53,3,Cash on delivery,False
+O01125,C0708,2025-12-19,Books,14.33,1,Wallet,False
+O01126,C0709,2024-03-29,Beauty,34.68,1,Card,False
+O01127,C0709,2024-06-13,Electronics,12.27,2,Wallet,False
+O01128,C0710,2024-05-25,Fashion,43.62,1,Card,False
+O01129,C0711,2025-03-20,Fashion,70.58,2,Card,False
+O01130,C0711,2024-08-11,Fashion,75.56,3,Card,False
+O01131,C0711,2024-06-28,Electronics,85.31,1,Card,False
+O01132,C0711,2024-08-05,Books,21.28,3,Cash on delivery,False
+O01133,C0712,2025-02-28,Electronics,105.18,1,Cash on delivery,False
+O01134,C0712,2025-06-02,Beauty,40.35,2,Card,True
+O01135,C0713,2025-12-26,Home,44.26,3,Cash on delivery,False
+O01136,C0715,2025-02-16,Electronics,84.53,1,Wallet,False
+O01137,C0715,2025-07-23,Electronics,74.23,3,Cash on delivery,False
+O01138,C0716,2025-12-31,Home,10.37,2,Card,False
+O01139,C0717,2024-12-23,Fashion,32.76,2,Card,False
+O01140,C0718,2024-08-17,Fashion,62.63,1,Card,False
+O01141,C0719,2025-06-05,Electronics,110.79,1,Card,False
+O01142,C0720,2025-12-11,Beauty,15.66,3,Cash on delivery,False
+O01143,C0721,2024-09-15,Beauty,37.38,1,Cash on delivery,False
+O01144,C0721,2024-08-09,Books,23.21,2,Card,False
+O01145,C0721,2024-07-12,Books,10.79,2,Card,False
+O01146,C0721,2025-03-05,Fashion,78.48,2,Cash on delivery,False
+O01147,C0721,2024-12-01,Home,25.97,1,Card,False
+O01148,C0721,2024-08-17,Electronics,59.65,2,Card,False
+O01149,C0726,2025-09-13,Books,23.08,3,Cash on delivery,False
+O01150,C0727,2025-01-31,Electronics,67.35,2,Wallet,False
+O01151,C0727,2025-03-27,Beauty,41.19,3,Cash on delivery,False
+O01152,C0728,2025-05-28,Fashion,59.67,3,Card,False
+O01153,C0728,2025-05-11,Fashion,76.77,3,Card,False
+O01154,C0729,2025-07-15,Electronics,102.44,2,Card,False
+O01155,C0729,2025-05-06,Home,32.47,3,Card,False
+O01156,C0730,2025-02-18,Fashion,74.02,1,Card,False
+O01157,C0730,2025-01-18,Beauty,26.44,1,Card,False
+O01158,C0732,2025-12-24,Beauty,9.73,1,Card,False
+O01159,C0733,2024-10-21,Electronics,43.08,2,Card,False
+O01160,C0735,2025-09-16,Beauty,6.38,2,Wallet,False
+O01161,C0736,2025-01-04,Fashion,26.93,3,Wallet,False
+O01162,C0736,2024-07-14,Electronics,72.23,2,Card,False
+O01163,C0737,2025-10-29,Beauty,24.16,3,Cash on delivery,False
+O01164,C0738,2025-06-14,Electronics,106.36,1,Card,False
+O01165,C0739,2024-05-08,Fashion,46.28,3,Card,False
+O01166,C0739,2024-06-18,Beauty,5.52,3,Card,False
+O01167,C0740,2024-08-26,Fashion,25.37,3,Card,False
+O01168,C0740,2024-07-25,Fashion,21.11,2,Cash on delivery,False
+O01169,C0741,2024-04-11,Fashion,47.99,2,Card,False
+O01170,C0742,2025-04-05,Electronics,88.55,3,Cash on delivery,False
+O01171,C0742,2024-10-03,Fashion,26.52,2,Card,False
+O01172,C0743,2024-03-20,Electronics,105.97,3,Wallet,False
+O01173,C0743,2024-08-11,Beauty,39.41,2,Cash on delivery,False
+O01174,C0744,2025-06-26,Electronics,115.78,1,Cash on delivery,False
+O01175,C0745,2025-12-14,Home,43.62,2,Card,False
+O01176,C0745,2025-12-10,Home,13.66,3,Wallet,False
+O01177,C0746,2025-11-29,Fashion,73.35,3,Wallet,False
+O01178,C0747,2025-12-06,Home,20.45,3,Card,False
+O01179,C0748,2024-09-12,Books,15.08,3,Wallet,False
+O01180,C0749,2024-08-06,Beauty,45.98,1,Card,True
+O01181,C0749,2024-06-26,Books,16.58,3,Wallet,False
+O01182,C0749,2024-12-08,Home,34.77,2,Cash on delivery,False
+O01183,C0749,2025-06-21,Home,52.13,2,Card,False
+O01184,C0752,2025-08-19,Beauty,18.23,1,Card,False
+O01185,C0753,2024-05-31,Books,24.39,1,Cash on delivery,False
+O01186,C0754,2025-07-06,Books,12.74,1,Card,False
+O01187,C0755,2025-03-13,Electronics,24.22,3,Card,False
+O01188,C0755,2025-01-24,Electronics,100.46,2,Cash on delivery,False
+O01189,C0756,2024-11-15,Beauty,18.02,2,Cash on delivery,False
+O01190,C0756,2025-06-05,Books,18.5,3,Card,False
+O01191,C0756,2025-02-14,Books,14.85,3,Card,False
+O01192,C0757,2025-02-17,Fashion,50.88,2,Cash on delivery,False
+O01193,C0758,2025-11-11,Fashion,78.23,3,Card,True
+O01194,C0758,2025-03-01,Electronics,110.29,3,Wallet,False
+O01195,C0759,2025-11-05,Home,13.33,2,Wallet,False
+O01196,C0759,2025-11-07,Beauty,30.18,2,Card,False
+O01197,C0760,2025-07-21,Fashion,12.23,2,Cash on delivery,False
+O01198,C0761,2024-04-13,Fashion,76.15,1,Card,False
+O01199,C0763,2024-10-12,Home,42.03,1,Cash on delivery,False
+O01200,C0764,2024-09-05,Beauty,23.38,1,Cash on delivery,False
+O01201,C0765,2025-03-09,Electronics,15.83,2,Wallet,False
+O01202,C0765,2025-06-28,Fashion,75.78,2,Wallet,False
+O01203,C0766,2025-12-30,Electronics,68.13,3,Card,False
+O01204,C0767,2024-07-16,Electronics,85.9,1,Cash on delivery,False
+O01205,C0767,2024-04-09,Electronics,90.23,2,Cash on delivery,False
+O01206,C0767,2024-09-27,Electronics,113.18,2,Cash on delivery,False
+O01207,C0768,2025-11-30,Home,51.45,1,Wallet,False
+O01208,C0768,2025-06-26,Electronics,51.05,1,Card,False
+O01209,C0768,2025-02-11,Fashion,56.94,1,Cash on delivery,False
+O01210,C0769,2024-08-05,Fashion,20.38,3,Card,False
+O01211,C0769,2025-02-11,Beauty,6.39,1,Card,False
+O01212,C0770,2025-11-12,Home,39.38,2,Cash on delivery,False
+O01213,C0770,2025-10-21,Fashion,68.99,2,Card,False
+O01214,C0771,2025-09-27,Home,58.18,3,Cash on delivery,False
+O01215,C0771,2025-06-21,Fashion,15.81,2,Cash on delivery,False
+O01216,C0771,2024-11-28,Books,8.64,1,Wallet,False
+O01217,C0772,2025-12-03,Beauty,39.53,2,Card,False
+O01218,C0773,2025-09-23,Books,19.21,3,Cash on delivery,False
+O01219,C0774,2024-03-20,Books,23.15,3,Cash on delivery,False
+O01220,C0774,2024-06-28,Home,13.88,1,Card,False
+O01221,C0774,2024-12-27,Books,9.54,3,Cash on delivery,False
+O01222,C0777,2025-09-13,Electronics,90.77,1,Cash on delivery,False
+O01223,C0777,2025-08-23,Fashion,37.2,1,Card,False
+O01224,C0777,2025-08-26,Home,12.74,1,Card,False
+O01225,C0779,2025-06-29,Fashion,14.96,2,Cash on delivery,False
+O01226,C0780,2025-10-16,Electronics,41.31,1,Cash on delivery,False
+O01227,C0780,2025-12-05,Home,28.53,2,Card,False
+O01228,C0781,2025-09-09,Electronics,83.1,3,Card,False
+O01229,C0781,2025-12-19,Home,20.95,1,Cash on delivery,False
+O01230,C0782,2024-08-05,Electronics,99.08,3,Cash on delivery,False
+O01231,C0782,2024-08-16,Electronics,107.88,3,Card,False
+O01232,C0783,2025-08-25,Books,6.04,1,Card,False
+O01233,C0784,2025-08-23,Electronics,63.95,2,Card,False
+O01234,C0784,2025-07-01,Beauty,38.51,2,Card,False
+O01235,C0784,2025-06-23,Fashion,76.56,1,Cash on delivery,False
+O01236,C0785,2025-08-28,Beauty,35.13,1,Cash on delivery,False
+O01237,C0785,2025-09-02,Beauty,25.79,2,Cash on delivery,False
+O01238,C0785,2025-08-03,Fashion,61.86,1,Wallet,True
+O01239,C0787,2025-09-14,Beauty,35.66,2,Cash on delivery,False
+O01240,C0788,2025-04-24,Fashion,34.07,3,Wallet,False
+O01241,C0788,2024-11-07,Fashion,24.02,1,Card,False
+O01242,C0789,2024-11-19,Fashion,33.89,2,Card,False
+O01243,C0789,2024-11-24,Beauty,43.05,3,Card,False
+O01244,C0794,2025-08-22,Electronics,100.2,2,Cash on delivery,True
+O01245,C0794,2025-12-22,Home,35.88,3,Cash on delivery,False
+O01246,C0794,2025-10-22,Books,13.68,2,Card,False
+O01247,C0794,2025-07-07,Beauty,7.45,3,Wallet,False
+O01248,C0794,2025-07-24,Electronics,115.22,1,Card,False
+O01249,C0795,2024-05-14,Books,11.39,1,Card,False
+O01250,C0795,2024-11-27,Books,7.18,2,Cash on delivery,False
+O01251,C0796,2024-12-20,Electronics,40.74,3,Card,False
+O01252,C0796,2024-11-18,Beauty,23.78,2,Cash on delivery,False
+O01253,C0797,2025-10-19,Electronics,96.86,3,Card,False
+O01254,C0798,2025-09-09,Fashion,72.59,1,Card,False
+O01255,C0800,2025-11-23,Electronics,43.39,1,Wallet,False
+O01256,C0801,2024-10-19,Home,24.78,3,Wallet,False
+O01257,C0802,2025-08-28,Books,18.63,1,Cash on delivery,False
+O01258,C0804,2025-03-22,Electronics,38.86,3,Card,False
+O01259,C0805,2024-05-09,Home,11.83,3,Card,False
+O01260,C0806,2024-08-25,Electronics,61.15,2,Cash on delivery,False
+O01261,C0806,2024-08-24,Fashion,13.51,1,Wallet,False
+O01262,C0806,2025-05-31,Fashion,55.81,2,Card,False
+O01263,C0806,2024-08-04,Home,8.89,1,Card,False
+O01264,C0806,2024-11-28,Books,14.5,3,Card,False
+O01265,C0807,2025-07-15,Fashion,79.81,2,Wallet,True
+O01266,C0809,2024-05-15,Home,24.65,2,Card,False
+O01267,C0809,2024-03-17,Fashion,30.22,1,Cash on delivery,False
+O01268,C0810,2024-12-19,Home,36.16,3,Card,False
+O01269,C0811,2025-12-30,Electronics,83.05,3,Cash on delivery,False
+O01270,C0813,2025-09-15,Electronics,86.67,3,Cash on delivery,False
+O01271,C0814,2024-12-05,Electronics,105.84,2,Card,False
+O01272,C0814,2024-12-24,Electronics,50.89,1,Card,True
+O01273,C0815,2025-09-11,Electronics,40.1,3,Card,False
+O01274,C0816,2024-08-21,Electronics,81.9,2,Card,False
+O01275,C0816,2024-05-29,Books,6.41,1,Cash on delivery,False
+O01276,C0816,2024-05-18,Beauty,22.03,1,Wallet,False
+O01277,C0818,2025-09-06,Fashion,45.24,1,Cash on delivery,False
+O01278,C0818,2025-05-03,Home,59.53,1,Card,False
+O01279,C0819,2025-12-25,Fashion,67.99,3,Wallet,True
+O01280,C0819,2025-11-05,Fashion,37.58,2,Card,False
+O01281,C0820,2025-04-15,Beauty,23.28,1,Cash on delivery,False
+O01282,C0821,2025-07-07,Books,15.19,1,Card,True
+O01283,C0822,2025-10-22,Electronics,114.21,3,Wallet,False
+O01284,C0822,2025-09-05,Beauty,27.75,1,Card,False
+O01285,C0823,2025-04-10,Electronics,107.34,1,Card,True
+O01286,C0826,2024-06-15,Beauty,28.69,2,Card,False
+O01287,C0827,2024-12-27,Home,33.56,1,Card,False
+O01288,C0828,2024-07-01,Home,30.56,2,Card,False
+O01289,C0828,2024-06-17,Fashion,63.84,3,Wallet,False
+O01290,C0829,2025-04-29,Electronics,103.41,3,Card,False
+O01291,C0829,2024-11-19,Fashion,48.96,3,Cash on delivery,False
+O01292,C0830,2024-04-08,Fashion,50.61,3,Cash on delivery,False
+O01293,C0831,2025-07-27,Beauty,12.57,2,Wallet,False
+O01294,C0831,2025-07-21,Home,12.53,3,Wallet,False
+O01295,C0832,2024-11-02,Beauty,30.34,2,Card,False
+O01296,C0832,2024-08-06,Beauty,48.92,1,Card,False
+O01297,C0832,2024-06-16,Home,50.53,1,Cash on delivery,True
+O01298,C0833,2025-08-29,Electronics,13.79,3,Cash on delivery,False
+O01299,C0835,2024-12-26,Electronics,48.13,2,Card,False
+O01300,C0837,2025-05-16,Books,13.42,2,Cash on delivery,False
+O01301,C0837,2025-10-31,Fashion,35.32,3,Wallet,False
+O01302,C0837,2025-04-20,Beauty,17.81,1,Wallet,False
+O01303,C0837,2025-04-18,Books,22.57,3,Wallet,False
+O01304,C0839,2024-06-21,Books,8.03,2,Card,False
+O01305,C0839,2025-03-01,Home,50.17,3,Card,False
+O01306,C0839,2024-12-01,Fashion,61.77,3,Card,False
+O01307,C0839,2025-03-17,Beauty,44.56,2,Cash on delivery,False
+O01308,C0839,2024-11-18,Fashion,10.54,2,Card,False
+O01309,C0840,2024-07-16,Books,5.33,2,Cash on delivery,False
+O01310,C0840,2024-04-15,Fashion,40.06,2,Card,False
+O01311,C0840,2024-10-13,Fashion,56.94,3,Cash on delivery,False
+O01312,C0840,2024-04-05,Electronics,49.61,2,Card,False
+O01313,C0840,2024-04-07,Books,15.27,3,Cash on delivery,False
+O01314,C0841,2025-05-30,Fashion,33.57,3,Card,True
+O01315,C0841,2025-01-25,Fashion,48.4,3,Card,True
+O01316,C0842,2025-08-28,Electronics,15.38,1,Cash on delivery,False
+O01317,C0842,2025-01-28,Electronics,86.06,2,Cash on delivery,False
+O01318,C0842,2025-03-27,Electronics,118.97,3,Card,False
+O01319,C0843,2025-07-14,Home,7.99,2,Card,False
+O01320,C0844,2024-06-27,Fashion,38.26,2,Card,False
+O01321,C0844,2024-05-23,Home,21.75,1,Cash on delivery,False
+O01322,C0845,2024-05-16,Beauty,24.57,3,Card,False
+O01323,C0845,2024-04-18,Fashion,17.7,3,Wallet,False
+O01324,C0845,2024-09-30,Beauty,38.65,1,Cash on delivery,False
+O01325,C0846,2025-06-18,Electronics,10.77,1,Cash on delivery,False
+O01326,C0846,2025-10-11,Fashion,17.49,2,Cash on delivery,False
+O01327,C0847,2025-11-04,Electronics,119.21,2,Card,False
+O01328,C0850,2025-04-17,Electronics,70.79,3,Cash on delivery,False
+O01329,C0853,2024-12-03,Electronics,72.49,2,Wallet,False
+O01330,C0853,2025-11-30,Fashion,17.36,1,Cash on delivery,False
+O01331,C0853,2025-01-09,Beauty,10.47,3,Cash on delivery,False
+O01332,C0853,2025-01-04,Electronics,66.07,3,Wallet,False
+O01333,C0853,2024-12-20,Fashion,37.98,2,Cash on delivery,False
+O01334,C0854,2025-07-22,Home,29.77,2,Cash on delivery,False
+O01335,C0856,2025-05-29,Fashion,74.68,1,Cash on delivery,False
+O01336,C0856,2024-02-11,Books,13.72,2,Card,False
+O01337,C0856,2024-03-15,Fashion,46.71,2,Cash on delivery,False
+O01338,C0856,2024-04-15,Fashion,18.74,3,Card,False
+O01339,C0858,2025-03-21,Electronics,69.7,3,Card,False
+O01340,C0859,2025-02-06,Home,16.96,2,Card,False
+O01341,C0859,2025-09-08,Books,24.9,2,Cash on delivery,False
+O01342,C0859,2025-05-28,Electronics,93.45,3,Cash on delivery,False
+O01343,C0859,2025-03-25,Fashion,76.83,1,Wallet,True
+O01344,C0863,2024-03-14,Beauty,11.76,2,Cash on delivery,False
+O01345,C0863,2024-03-05,Electronics,49.74,3,Cash on delivery,False
+O01346,C0865,2025-11-09,Electronics,33.76,1,Cash on delivery,False
+O01347,C0866,2025-01-02,Home,25.6,3,Card,False
+O01348,C0866,2025-02-12,Electronics,40.02,2,Wallet,False
+O01349,C0866,2024-10-18,Electronics,81.09,1,Wallet,False
+O01350,C0867,2025-06-23,Electronics,18.3,3,Cash on delivery,False
+O01351,C0867,2025-06-30,Fashion,44.51,1,Card,False
+O01352,C0870,2025-08-14,Electronics,13.48,2,Wallet,False
+O01353,C0870,2025-04-04,Home,58.48,1,Card,False
+O01354,C0870,2025-09-17,Books,23.65,1,Wallet,False
+O01355,C0870,2025-06-21,Fashion,35.56,2,Cash on delivery,False
+O01356,C0871,2024-02-06,Beauty,33.68,2,Card,False
+O01357,C0874,2024-10-11,Books,24.71,1,Card,False
+O01358,C0874,2024-03-25,Electronics,58.19,3,Card,False
+O01359,C0876,2024-08-04,Fashion,58.94,1,Card,True
+O01360,C0876,2024-03-06,Home,19.62,3,Cash on delivery,False
+O01361,C0877,2025-01-30,Electronics,85.33,3,Cash on delivery,False
+O01362,C0878,2025-09-10,Electronics,85.73,2,Cash on delivery,True
+O01363,C0878,2025-07-24,Electronics,51.54,2,Cash on delivery,False
+O01364,C0878,2025-11-05,Electronics,33.95,3,Wallet,False
+O01365,C0879,2024-05-01,Home,25.72,3,Card,False
+O01366,C0879,2024-05-03,Fashion,39.92,2,Card,False
+O01367,C0880,2025-08-09,Fashion,53.26,1,Card,False
+O01368,C0880,2025-10-05,Fashion,54.3,1,Wallet,False
+O01369,C0881,2025-02-19,Beauty,45.8,2,Cash on delivery,False
+O01370,C0881,2025-08-02,Fashion,43.1,1,Wallet,False
+O01371,C0882,2024-10-07,Fashion,70.38,2,Card,False
+O01372,C0883,2024-07-20,Electronics,102.7,2,Card,False
+O01373,C0884,2024-10-09,Fashion,11.75,2,Cash on delivery,False
+O01374,C0884,2024-02-18,Electronics,78.96,2,Cash on delivery,False
+O01375,C0885,2024-10-14,Beauty,26.06,3,Cash on delivery,False
+O01376,C0885,2024-06-17,Fashion,61.05,1,Cash on delivery,False
+O01377,C0885,2024-11-11,Electronics,109.54,3,Wallet,False
+O01378,C0885,2024-08-12,Books,5.95,3,Card,False
+O01379,C0886,2024-09-21,Beauty,32.17,2,Cash on delivery,False
+O01380,C0886,2024-08-12,Home,11.25,2,Cash on delivery,False
+O01381,C0886,2024-11-05,Home,55.55,3,Wallet,False
+O01382,C0887,2025-10-10,Fashion,56.88,1,Cash on delivery,False
+O01383,C0888,2025-04-08,Beauty,22.86,1,Cash on delivery,False
+O01384,C0888,2025-01-04,Home,34.49,3,Card,False
+O01385,C0889,2024-05-21,Electronics,64.48,2,Cash on delivery,False
+O01386,C0889,2024-12-11,Electronics,78.96,2,Card,False
+O01387,C0890,2025-06-23,Fashion,61.85,2,Wallet,False
+O01388,C0891,2025-05-29,Beauty,39.71,3,Wallet,False
+O01389,C0892,2025-08-29,Fashion,34.55,2,Card,True
+O01390,C0893,2025-09-01,Books,9.39,1,Cash on delivery,False
+O01391,C0893,2025-06-22,Fashion,46.35,3,Card,False
+O01392,C0893,2025-09-02,Fashion,63.18,2,Card,True
+O01393,C0894,2025-12-02,Home,50.58,1,Cash on delivery,False
+O01394,C0895,2025-06-18,Home,22.84,1,Wallet,False
+O01395,C0895,2025-07-02,Fashion,65.69,2,Cash on delivery,False
+O01396,C0896,2024-10-06,Home,7.22,2,Card,False
+O01397,C0897,2025-02-24,Books,9.18,2,Wallet,False
+O01398,C0898,2025-01-15,Beauty,35.56,1,Wallet,False
+O01399,C0898,2025-04-13,Books,18.7,3,Card,False
+O01400,C0898,2024-10-31,Electronics,82.06,3,Wallet,False
+O01401,C0899,2025-08-04,Books,23.71,2,Card,False
+O01402,C0899,2025-08-22,Beauty,30.51,3,Card,False
+O01403,C0899,2025-11-03,Home,24.61,2,Cash on delivery,False
+O01404,C0900,2024-11-02,Books,22.42,1,Card,False
+O01405,C0901,2025-01-13,Books,21.8,2,Cash on delivery,False
+O01406,C0901,2025-07-19,Home,28.06,2,Card,False
+O01407,C0902,2025-10-04,Books,14.42,3,Card,False
+O01408,C0903,2025-07-24,Fashion,39.59,1,Cash on delivery,False
+O01409,C0904,2024-03-04,Electronics,48.05,3,Cash on delivery,True
+O01410,C0904,2024-03-17,Electronics,28.89,2,Wallet,False
+O01411,C0905,2025-09-26,Fashion,37.52,1,Card,False
+O01412,C0906,2024-10-05,Fashion,19.23,2,Cash on delivery,False
+O01413,C0906,2025-01-31,Beauty,44.53,2,Cash on delivery,False
+O01414,C0907,2025-12-04,Fashion,15.0,3,Card,False
+O01415,C0907,2025-07-23,Fashion,57.93,1,Card,False
+O01416,C0908,2025-05-13,Fashion,74.67,2,Card,False
+O01417,C0908,2025-09-25,Home,29.41,3,Wallet,True
+O01418,C0908,2025-04-15,Fashion,46.88,2,Cash on delivery,False
+O01419,C0908,2025-10-12,Home,17.68,2,Card,False
+O01420,C0909,2025-03-31,Books,21.53,2,Card,False
+O01421,C0909,2025-06-02,Electronics,55.51,1,Cash on delivery,False
+O01422,C0909,2025-03-26,Electronics,36.52,2,Card,False
+O01423,C0910,2024-11-22,Home,22.18,1,Wallet,False
+O01424,C0913,2025-04-17,Home,58.98,2,Card,False
+O01425,C0916,2024-09-06,Beauty,24.85,1,Card,False
+O01426,C0916,2024-04-28,Fashion,52.36,3,Cash on delivery,False
+O01427,C0916,2024-07-28,Books,7.34,2,Cash on delivery,False
+O01428,C0917,2025-06-10,Books,8.61,1,Cash on delivery,False
+O01429,C0919,2025-02-21,Fashion,19.92,2,Card,False
+O01430,C0919,2024-09-24,Electronics,66.88,3,Cash on delivery,False
+O01431,C0920,2025-05-15,Beauty,27.9,1,Card,False
+O01432,C0920,2025-12-06,Home,7.36,2,Card,False
+O01433,C0920,2024-10-27,Books,7.17,2,Wallet,False
+O01434,C0920,2025-07-21,Home,25.11,1,Wallet,False
+O01435,C0920,2025-01-26,Beauty,22.9,2,Cash on delivery,False
+O01436,C0920,2024-12-03,Electronics,108.89,1,Card,False
+O01437,C0920,2024-12-06,Home,36.73,3,Wallet,False
+O01438,C0920,2025-03-27,Home,36.18,3,Card,False
+O01439,C0921,2025-05-14,Electronics,103.29,3,Card,False
+O01440,C0921,2025-03-04,Beauty,37.72,3,Cash on delivery,False
+O01441,C0921,2025-01-01,Books,21.15,3,Wallet,False
+O01442,C0921,2025-03-28,Beauty,16.96,2,Card,False
+O01443,C0922,2024-07-05,Beauty,37.84,3,Card,False
+O01444,C0922,2024-07-28,Home,57.71,3,Cash on delivery,False
+O01445,C0923,2025-07-08,Books,19.6,2,Wallet,False
+O01446,C0923,2025-10-05,Beauty,46.77,1,Card,True
+O01447,C0923,2025-08-11,Home,44.85,2,Cash on delivery,False
+O01448,C0923,2025-07-03,Electronics,67.22,3,Card,False
+O01449,C0923,2025-08-03,Books,21.43,2,Wallet,False
+O01450,C0923,2025-08-10,Fashion,11.59,3,Card,False
+O01451,C0924,2025-10-08,Electronics,103.8,2,Card,False
+O01452,C0924,2025-11-13,Beauty,21.49,2,Cash on delivery,False
+O01453,C0925,2025-02-21,Books,19.87,3,Cash on delivery,False
+O01454,C0926,2024-03-11,Home,36.01,1,Card,False
+O01455,C0928,2024-05-16,Books,14.96,1,Card,False
+O01456,C0928,2025-02-21,Beauty,25.57,2,Cash on delivery,False
+O01457,C0928,2024-09-03,Fashion,54.05,1,Card,False
+O01458,C0929,2025-10-24,Electronics,65.67,3,Cash on delivery,False
+O01459,C0930,2025-08-09,Books,21.91,2,Card,False
+O01460,C0931,2025-09-16,Books,12.89,2,Card,False
+O01461,C0933,2025-12-08,Beauty,27.37,1,Cash on delivery,False
+O01462,C0933,2025-11-06,Home,31.35,3,Card,True
+O01463,C0934,2024-03-08,Electronics,50.88,2,Cash on delivery,False
+O01464,C0937,2025-01-10,Electronics,101.35,2,Cash on delivery,False
+O01465,C0938,2025-07-02,Books,11.41,3,Wallet,False
+O01466,C0938,2025-12-24,Electronics,62.92,3,Card,False
+O01467,C0939,2025-06-10,Electronics,74.54,3,Card,False
+O01468,C0939,2025-09-20,Beauty,44.85,1,Card,False
+O01469,C0940,2025-11-17,Beauty,22.95,1,Cash on delivery,False
+O01470,C0940,2025-10-13,Electronics,107.59,1,Card,False
+O01471,C0942,2025-08-10,Home,17.38,2,Wallet,False
+O01472,C0942,2025-06-03,Electronics,20.79,2,Cash on delivery,True
+O01473,C0943,2024-11-20,Books,11.1,2,Wallet,False
+O01474,C0943,2025-03-31,Home,49.65,1,Cash on delivery,False
+O01475,C0944,2025-10-30,Beauty,38.3,3,Wallet,False
+O01476,C0944,2025-10-24,Home,50.52,2,Card,True
+O01477,C0944,2025-09-14,Electronics,35.52,3,Card,False
+O01478,C0945,2025-09-07,Books,4.06,1,Cash on delivery,False
+O01479,C0946,2024-08-24,Beauty,35.92,1,Card,False
+O01480,C0946,2025-03-30,Electronics,75.51,2,Wallet,False
+O01481,C0946,2025-02-02,Beauty,16.19,1,Card,False
+O01482,C0947,2025-05-28,Home,12.74,2,Wallet,False
+O01483,C0947,2025-08-14,Home,39.92,3,Cash on delivery,False
+O01484,C0947,2025-07-21,Fashion,21.11,3,Cash on delivery,False
+O01485,C0948,2025-02-17,Beauty,19.32,3,Card,False
+O01486,C0949,2025-03-04,Home,17.12,3,Card,False
+O01487,C0949,2025-02-17,Beauty,18.67,2,Card,False
+O01488,C0951,2025-04-10,Beauty,41.3,2,Cash on delivery,False
+O01489,C0951,2025-05-28,Books,18.75,1,Card,False
+O01490,C0952,2025-09-16,Electronics,89.19,3,Cash on delivery,False
+O01491,C0952,2025-07-24,Fashion,46.74,3,Cash on delivery,False
+O01492,C0952,2025-07-15,Electronics,42.17,1,Card,False
+O01493,C0953,2025-07-27,Electronics,77.13,1,Card,False
+O01494,C0954,2024-07-08,Electronics,89.83,2,Cash on delivery,False
+O01495,C0955,2025-02-14,Fashion,64.48,3,Wallet,False
+O01496,C0955,2025-05-19,Fashion,33.47,3,Wallet,False
+O01497,C0956,2025-01-08,Beauty,34.0,1,Cash on delivery,False
+O01498,C0956,2024-10-19,Beauty,26.11,3,Cash on delivery,False
+O01499,C0957,2025-06-21,Beauty,44.63,1,Card,False
+O01500,C0957,2025-02-08,Beauty,16.37,3,Card,False
+O01501,C0958,2024-04-26,Electronics,32.62,1,Wallet,False
+O01502,C0958,2024-06-20,Beauty,41.38,2,Wallet,False
+O01503,C0959,2024-09-13,Electronics,79.73,1,Card,False
+O01504,C0959,2024-09-14,Electronics,51.96,2,Cash on delivery,True
+O01505,C0960,2025-03-01,Electronics,98.27,3,Wallet,False
+O01506,C0960,2024-08-29,Electronics,14.92,3,Card,False
+O01507,C0960,2024-11-15,Fashion,34.47,3,Card,False
+O01508,C0960,2024-11-11,Home,15.72,3,Cash on delivery,False
+O01509,C0960,2024-08-31,Home,12.32,3,Card,False
+O01510,C0960,2024-12-16,Electronics,17.39,2,Cash on delivery,False
+O01511,C0961,2024-10-09,Electronics,12.59,3,Wallet,False
+O01512,C0961,2024-11-06,Fashion,8.1,2,Cash on delivery,False
+O01513,C0962,2025-05-27,Electronics,43.53,1,Card,False
+O01514,C0962,2025-05-27,Electronics,117.24,1,Card,False
+O01515,C0962,2025-06-10,Beauty,35.55,3,Cash on delivery,False
+O01516,C0963,2024-10-05,Books,4.49,1,Wallet,False
+O01517,C0963,2024-11-04,Home,12.1,2,Cash on delivery,False
+O01518,C0963,2024-12-03,Home,35.25,2,Cash on delivery,False
+O01519,C0964,2025-05-19,Books,9.31,3,Card,False
+O01520,C0964,2025-06-13,Electronics,94.28,1,Card,False
+O01521,C0964,2024-11-09,Electronics,75.37,1,Card,False
+O01522,C0966,2025-02-27,Home,51.14,3,Cash on delivery,False
+O01523,C0966,2025-04-13,Books,4.15,3,Card,False
+O01524,C0966,2025-02-04,Home,31.37,2,Card,False
+O01525,C0966,2025-06-22,Electronics,94.52,1,Cash on delivery,False
+O01526,C0969,2025-03-21,Electronics,111.24,2,Card,False
+O01527,C0969,2024-10-04,Electronics,73.27,1,Card,False
+O01528,C0969,2025-01-09,Fashion,52.63,2,Wallet,True
+O01529,C0969,2025-04-16,Electronics,105.42,3,Card,False
+O01530,C0969,2024-10-30,Fashion,58.17,3,Card,False
+O01531,C0970,2025-03-11,Books,3.77,2,Cash on delivery,False
+O01532,C0970,2024-12-07,Fashion,62.96,3,Card,False
+O01533,C0970,2024-12-18,Home,50.57,2,Card,False
+O01534,C0972,2025-11-19,Electronics,81.19,2,Cash on delivery,False
+O01535,C0973,2024-10-19,Home,51.09,2,Cash on delivery,False
+O01536,C0973,2024-10-25,Home,50.84,1,Cash on delivery,False
+O01537,C0974,2024-06-26,Home,13.22,3,Card,False
+O01538,C0975,2025-06-05,Fashion,75.43,1,Card,False
+O01539,C0975,2025-02-17,Beauty,18.45,3,Cash on delivery,False
+O01540,C0975,2025-04-13,Home,33.8,1,Card,False
+O01541,C0976,2025-08-14,Home,56.87,1,Card,False
+O01542,C0976,2025-09-08,Electronics,16.86,3,Card,False
+O01543,C0977,2025-12-10,Beauty,28.11,2,Card,False
+O01544,C0978,2025-12-04,Home,41.22,1,Card,False
+O01545,C0980,2025-10-02,Home,33.39,2,Card,False
+O01546,C0980,2025-11-02,Fashion,15.26,1,Cash on delivery,False
+O01547,C0982,2024-09-10,Beauty,13.38,2,Card,False
+O01548,C0983,2024-08-17,Fashion,61.46,3,Cash on delivery,False
+O01549,C0985,2025-09-16,Electronics,48.81,2,Cash on delivery,False
+O01550,C0986,2024-09-21,Beauty,35.75,2,Cash on delivery,False
+O01551,C0987,2024-12-22,Books,20.98,2,Card,False
+O01552,C0987,2025-05-26,Home,58.06,3,Card,False
+O01553,C0989,2025-06-09,Electronics,50.59,3,Card,False
+O01554,C0990,2024-04-02,Fashion,33.45,2,Wallet,False
+O01555,C0990,2025-02-09,Fashion,43.23,2,Cash on delivery,True
+O01556,C0991,2024-03-18,Fashion,59.64,2,Cash on delivery,False
+O01557,C0991,2025-06-04,Fashion,79.08,3,Card,False
+O01558,C0991,2024-02-29,Beauty,29.68,2,Wallet,True
+O01559,C0992,2024-09-13,Beauty,27.21,3,Card,True
+O01560,C0992,2024-08-23,Fashion,77.8,2,Cash on delivery,False
+O01561,C0994,2024-09-07,Electronics,113.02,2,Cash on delivery,False
+O01562,C0994,2024-07-14,Fashion,63.64,3,Cash on delivery,False
+O01563,C0994,2024-08-22,Beauty,12.29,3,Cash on delivery,False
+O01564,C0996,2025-05-11,Home,15.58,1,Cash on delivery,False
+O01565,C0996,2025-02-26,Electronics,111.91,3,Cash on delivery,True
+O01566,C0996,2025-05-27,Fashion,13.44,3,Card,False
+O01567,C0997,2025-07-22,Fashion,67.14,1,Card,False
+O01568,C0997,2024-12-27,Home,9.01,2,Cash on delivery,False
+O01569,C0997,2025-03-27,Beauty,26.24,2,Cash on delivery,False
+O01570,C0998,2024-02-24,Fashion,28.3,1,Cash on delivery,False
+O01571,C0998,2024-07-21,Books,5.45,2,Cash on delivery,False
+O01572,C0998,2024-10-22,Electronics,11.9,1,Cash on delivery,False
+O01573,C0999,2024-07-17,Books,13.68,2,Card,False
+O01574,C1001,2024-12-05,Books,10.94,3,Card,False
+O01575,C1001,2024-10-21,Home,44.48,3,Wallet,False
+O01576,C1002,2024-10-28,Fashion,67.08,3,Card,False
+O01577,C1002,2025-01-23,Electronics,65.5,1,Card,False
+O01578,C1002,2024-12-30,Home,17.72,3,Cash on delivery,False
+O01579,C1004,2025-04-19,Electronics,21.81,3,Wallet,False
+O01580,C1004,2024-12-31,Fashion,70.37,3,Cash on delivery,True
+O01581,C1004,2025-03-09,Books,6.5,2,Wallet,False
+O01582,C1005,2025-09-24,Electronics,18.84,3,Card,False
+O01583,C1005,2025-10-01,Home,38.97,2,Card,False
+O01584,C1006,2024-10-20,Electronics,119.08,1,Cash on delivery,False
+O01585,C1006,2024-04-27,Fashion,57.06,3,Card,False
+O01586,C1006,2024-09-16,Beauty,22.01,2,Card,False
+O01587,C1006,2024-04-30,Fashion,57.54,2,Card,False
+O01588,C1006,2024-07-13,Home,40.4,3,Cash on delivery,False
+O01589,C1006,2024-10-26,Beauty,48.28,1,Card,False
+O01590,C1010,2025-08-21,Home,15.75,3,Cash on delivery,False
+O01591,C1011,2024-12-01,Electronics,93.23,1,Cash on delivery,False
+O01592,C1011,2025-01-04,Home,54.03,1,Cash on delivery,False
+O01593,C1012,2025-11-25,Electronics,90.03,3,Card,False
+O01594,C1012,2025-07-31,Beauty,16.99,1,Cash on delivery,False
+O01595,C1015,2025-02-15,Fashion,18.46,1,Cash on delivery,False
+O01596,C1015,2025-04-20,Home,52.09,2,Cash on delivery,True
+O01597,C1015,2025-02-18,Fashion,16.86,3,Wallet,False
+O01598,C1016,2024-09-25,Electronics,34.04,2,Cash on delivery,False
+O01599,C1016,2024-09-25,Beauty,26.64,1,Card,False
+O01600,C1016,2024-11-06,Fashion,63.4,3,Card,False
+O01601,C1016,2024-09-27,Beauty,23.16,1,Cash on delivery,False
+O01602,C1017,2024-06-27,Beauty,43.4,3,Card,False
+O01603,C1017,2024-07-06,Beauty,49.38,3,Card,False
+O01604,C1018,2025-03-11,Home,9.26,2,Card,False
+O01605,C1018,2025-11-26,Electronics,86.98,1,Wallet,False
+O01606,C1020,2025-03-08,Beauty,22.72,1,Cash on delivery,False
+O01607,C1020,2024-12-30,Books,18.68,2,Card,False
+O01608,C1023,2025-07-09,Home,44.63,2,Card,False
+O01609,C1023,2025-08-02,Electronics,44.02,3,Card,False
+O01610,C1024,2025-02-02,Electronics,67.23,2,Cash on delivery,True
+O01611,C1025,2024-09-03,Home,13.74,1,Card,False
+O01612,C1025,2024-08-09,Home,53.13,3,Wallet,True
+O01613,C1026,2025-02-04,Books,21.71,3,Cash on delivery,False
+O01614,C1026,2024-05-08,Fashion,27.24,3,Cash on delivery,False
+O01615,C1027,2025-09-08,Home,40.0,2,Cash on delivery,False
+O01616,C1027,2025-07-01,Books,9.86,3,Cash on delivery,True
+O01617,C1028,2025-03-05,Books,18.12,3,Cash on delivery,False
+O01618,C1029,2025-07-27,Fashion,65.76,2,Cash on delivery,True
+O01619,C1029,2025-07-26,Fashion,30.02,1,Wallet,True
+O01620,C1030,2025-01-26,Electronics,40.54,1,Cash on delivery,False
+O01621,C1030,2024-12-18,Fashion,78.43,2,Card,False
+O01622,C1030,2025-07-25,Fashion,68.25,2,Wallet,False
+O01623,C1031,2025-01-10,Fashion,19.37,1,Card,False
+O01624,C1035,2025-05-01,Beauty,39.36,1,Wallet,False
+O01625,C1036,2025-02-10,Beauty,19.36,3,Wallet,False
+O01626,C1036,2025-08-10,Fashion,71.83,3,Card,False
+O01627,C1036,2025-06-23,Fashion,28.88,2,Cash on delivery,False
+O01628,C1038,2024-10-26,Home,27.42,2,Cash on delivery,False
+O01629,C1038,2024-09-21,Home,33.36,1,Card,False
+O01630,C1038,2025-01-16,Books,10.66,3,Cash on delivery,False
+O01631,C1039,2025-05-08,Home,22.11,1,Card,False
+O01632,C1040,2024-12-23,Electronics,98.73,2,Card,False
+O01633,C1040,2024-10-02,Fashion,8.91,3,Cash on delivery,False
+O01634,C1042,2025-04-08,Home,30.51,1,Cash on delivery,False
+O01635,C1042,2024-07-16,Electronics,40.71,2,Card,True
+O01636,C1042,2025-01-21,Electronics,44.82,3,Wallet,False
+O01637,C1042,2024-07-13,Home,45.39,2,Card,False
+O01638,C1044,2025-11-06,Home,46.97,1,Card,False
+O01639,C1045,2024-07-22,Fashion,14.51,3,Wallet,False
+O01640,C1046,2024-09-21,Electronics,73.94,1,Card,False
+O01641,C1047,2025-01-27,Home,43.58,2,Card,True
+O01642,C1047,2025-05-04,Fashion,37.57,3,Cash on delivery,False
+O01643,C1047,2025-01-21,Electronics,97.85,1,Cash on delivery,False
+O01644,C1048,2025-01-18,Books,18.03,1,Cash on delivery,False
+O01645,C1049,2025-01-05,Fashion,32.51,2,Cash on delivery,False
+O01646,C1049,2025-09-09,Books,24.7,1,Card,False
+O01647,C1050,2025-10-29,Electronics,17.89,1,Cash on delivery,False
+O01648,C1050,2025-09-14,Beauty,7.93,1,Card,False
+O01649,C1051,2025-11-12,Home,50.63,3,Cash on delivery,True
+O01650,C1052,2024-07-20,Home,32.04,2,Card,False
+O01651,C1052,2024-06-17,Electronics,93.69,3,Cash on delivery,False
+O01652,C1053,2024-06-03,Books,17.89,1,Wallet,False
+O01653,C1055,2025-12-29,Beauty,23.95,3,Cash on delivery,False
+O01654,C1056,2024-12-17,Fashion,20.2,1,Cash on delivery,False
+O01655,C1056,2024-09-26,Books,14.65,3,Card,False
+O01656,C1057,2025-02-17,Fashion,78.17,1,Card,False
+O01657,C1057,2024-11-04,Home,48.23,3,Card,False
+O01658,C1058,2025-11-23,Electronics,54.4,2,Card,False
+O01659,C1058,2025-12-24,Books,20.7,2,Cash on delivery,False
+O01660,C1060,2024-08-22,Fashion,8.69,1,Cash on delivery,False
+O01661,C1062,2025-01-08,Books,12.6,1,Card,False
+O01662,C1063,2024-06-28,Fashion,42.96,2,Card,True
+O01663,C1064,2025-04-05,Fashion,70.89,3,Card,False
+O01664,C1067,2025-10-01,Fashion,34.06,3,Cash on delivery,False
+O01665,C1067,2025-09-16,Electronics,63.08,3,Cash on delivery,False
+O01666,C1068,2024-10-17,Books,19.05,1,Card,False
+O01667,C1069,2025-09-10,Books,11.95,3,Card,False
+O01668,C1069,2025-05-28,Fashion,53.88,1,Wallet,False
+O01669,C1069,2025-06-01,Books,16.5,3,Cash on delivery,False
+O01670,C1071,2024-10-11,Books,19.19,3,Card,False
+O01671,C1072,2024-06-05,Beauty,17.54,1,Card,False
+O01672,C1073,2024-09-22,Books,9.05,2,Card,True
+O01673,C1073,2024-07-25,Beauty,10.51,3,Card,False
+O01674,C1073,2024-07-01,Books,9.87,2,Cash on delivery,False
+O01675,C1073,2024-12-22,Electronics,48.12,1,Card,False
+O01676,C1073,2024-08-15,Electronics,63.78,3,Wallet,False
+O01677,C1073,2024-06-28,Electronics,16.38,2,Cash on delivery,False
+O01678,C1073,2024-05-03,Beauty,11.52,3,Card,False
+O01679,C1074,2024-08-28,Electronics,110.2,1,Card,False
+O01680,C1074,2024-04-20,Electronics,51.32,1,Card,False
+O01681,C1075,2024-08-25,Home,39.46,2,Wallet,False
+O01682,C1076,2025-11-08,Home,7.6,3,Cash on delivery,True
+O01683,C1076,2025-08-25,Beauty,13.65,3,Cash on delivery,False
+O01684,C1076,2025-11-11,Electronics,35.88,3,Cash on delivery,False
+O01685,C1076,2025-08-14,Fashion,33.05,1,Card,False
+O01686,C1076,2025-11-09,Home,23.07,2,Wallet,False
+O01687,C1077,2025-10-25,Electronics,28.09,1,Card,False
+O01688,C1078,2025-02-11,Electronics,25.3,2,Cash on delivery,False
+O01689,C1078,2024-10-12,Fashion,57.59,2,Cash on delivery,False
+O01690,C1078,2025-01-22,Books,15.83,2,Cash on delivery,False
+O01691,C1079,2025-03-15,Electronics,54.58,3,Wallet,False
+O01692,C1080,2025-10-13,Fashion,25.67,2,Card,False
+O01693,C1080,2025-07-15,Fashion,79.39,3,Card,False
+O01694,C1081,2025-11-18,Electronics,108.93,1,Card,False
+O01695,C1081,2025-11-05,Books,19.94,3,Wallet,False
+O01696,C1082,2024-09-02,Beauty,31.34,3,Card,False
+O01697,C1083,2025-06-13,Electronics,97.78,1,Card,False
+O01698,C1083,2025-04-11,Beauty,48.91,3,Cash on delivery,False
+O01699,C1084,2025-05-27,Beauty,8.14,1,Card,False
+O01700,C1084,2025-04-17,Fashion,31.77,2,Card,False
+O01701,C1084,2025-05-29,Fashion,27.11,1,Wallet,False
+O01702,C1084,2025-08-13,Fashion,74.64,2,Card,False
+O01703,C1085,2025-04-11,Electronics,83.72,1,Cash on delivery,True
+O01704,C1085,2025-09-27,Beauty,22.03,3,Card,False
+O01705,C1087,2025-10-19,Beauty,46.18,3,Card,False
+O01706,C1088,2024-12-12,Books,14.69,3,Card,False
+O01707,C1089,2025-06-11,Books,24.96,3,Cash on delivery,False
+O01708,C1089,2025-06-11,Fashion,68.68,1,Cash on delivery,True
+O01709,C1090,2024-06-08,Fashion,66.85,2,Cash on delivery,False
+O01710,C1090,2024-03-04,Electronics,91.44,3,Cash on delivery,False
+O01711,C1090,2024-02-12,Electronics,56.0,1,Cash on delivery,False
+O01712,C1091,2025-03-04,Home,53.37,3,Cash on delivery,False
+O01713,C1091,2024-09-15,Fashion,11.9,1,Card,False
+O01714,C1093,2025-06-09,Beauty,20.99,2,Card,False
+O01715,C1093,2024-10-07,Books,14.26,3,Wallet,False
+O01716,C1094,2025-09-23,Fashion,20.69,2,Card,False
+O01717,C1095,2024-12-05,Electronics,70.22,3,Wallet,False
+O01718,C1096,2024-04-07,Electronics,76.29,1,Card,False
+O01719,C1097,2025-01-18,Home,59.32,1,Card,False
+O01720,C1097,2025-02-20,Fashion,32.97,2,Cash on delivery,False
+O01721,C1097,2025-01-15,Beauty,28.56,3,Card,False
+O01722,C1097,2025-04-26,Beauty,48.07,3,Card,False
+O01723,C1098,2024-08-14,Beauty,15.11,1,Cash on delivery,False
+O01724,C1098,2024-03-27,Books,5.91,3,Card,False
+O01725,C1100,2025-08-01,Fashion,26.64,3,Card,False
+O01726,C1101,2024-12-11,Books,12.93,1,Card,False
+O01727,C1101,2025-06-25,Fashion,37.88,2,Wallet,False
+O01728,C1102,2024-10-04,Beauty,10.66,3,Card,False
+O01729,C1102,2024-06-13,Home,32.58,1,Cash on delivery,False
+O01730,C1104,2025-01-11,Electronics,77.55,2,Cash on delivery,False
+O01731,C1104,2025-02-02,Home,48.56,2,Card,False
+O01732,C1105,2024-06-16,Fashion,18.76,3,Cash on delivery,False
+O01733,C1106,2025-12-16,Electronics,79.33,3,Card,False
+O01734,C1107,2024-12-08,Home,53.21,1,Card,False
+O01735,C1107,2024-10-15,Fashion,52.74,3,Card,False
+O01736,C1107,2024-08-08,Electronics,100.86,2,Cash on delivery,False
+O01737,C1107,2024-08-09,Electronics,10.02,3,Cash on delivery,False
+O01738,C1107,2024-08-05,Home,39.8,3,Card,False
+O01739,C1107,2024-05-13,Electronics,103.83,2,Card,False
+O01740,C1109,2025-01-08,Fashion,65.63,1,Card,True
+O01741,C1109,2024-11-01,Home,17.43,1,Cash on delivery,False
+O01742,C1109,2025-01-01,Electronics,52.33,3,Cash on delivery,True
+O01743,C1110,2025-11-25,Beauty,46.22,2,Wallet,False
+O01744,C1111,2024-08-06,Books,11.91,1,Card,False
+O01745,C1114,2025-07-23,Fashion,56.04,2,Card,False
+O01746,C1114,2024-09-07,Fashion,44.8,2,Card,False
+O01747,C1114,2025-07-06,Books,5.19,2,Cash on delivery,False
+O01748,C1115,2025-02-24,Electronics,65.52,3,Card,False
+O01749,C1115,2024-03-14,Fashion,17.55,3,Card,False
+O01750,C1116,2024-06-23,Books,5.11,2,Card,False
+O01751,C1117,2024-06-06,Fashion,19.9,2,Card,False
+O01752,C1117,2024-06-15,Electronics,53.02,1,Cash on delivery,False
+O01753,C1118,2025-12-01,Beauty,34.74,3,Card,False
+O01754,C1118,2024-10-10,Books,14.55,2,Cash on delivery,False
+O01755,C1118,2025-08-24,Home,56.46,3,Card,False
+O01756,C1119,2024-08-25,Fashion,44.0,3,Card,False
+O01757,C1119,2024-11-30,Beauty,21.28,2,Card,False
+O01758,C1119,2024-08-15,Fashion,71.25,1,Cash on delivery,False
+O01759,C1122,2025-09-15,Fashion,37.05,2,Cash on delivery,True
+O01760,C1123,2024-01-16,Fashion,31.28,2,Cash on delivery,False
+O01761,C1125,2025-05-01,Electronics,112.74,2,Card,False
+O01762,C1126,2024-10-04,Home,39.15,3,Card,False
+O01763,C1126,2024-07-11,Fashion,52.61,2,Cash on delivery,False
+O01764,C1126,2025-01-23,Home,20.31,1,Cash on delivery,False
+O01765,C1127,2024-10-22,Electronics,92.04,1,Card,False
+O01766,C1127,2024-07-14,Books,7.56,3,Card,False
+O01767,C1127,2024-08-03,Home,37.04,3,Card,False
+O01768,C1128,2024-06-18,Electronics,20.75,1,Card,False
+O01769,C1128,2025-01-07,Electronics,110.09,3,Cash on delivery,False
+O01770,C1129,2024-08-25,Home,21.84,2,Card,False
+O01771,C1129,2024-08-17,Fashion,31.62,3,Card,False
+O01772,C1130,2025-06-20,Home,25.15,1,Card,False
+O01773,C1130,2025-08-28,Electronics,55.33,3,Cash on delivery,False
+O01774,C1130,2025-11-28,Beauty,41.63,2,Card,False
+O01775,C1131,2025-08-02,Fashion,29.13,3,Card,False
+O01776,C1131,2025-09-24,Books,23.22,1,Cash on delivery,False
+O01777,C1132,2025-02-28,Books,16.44,1,Card,False
+O01778,C1132,2025-06-16,Beauty,22.82,1,Card,False
+O01779,C1133,2024-06-03,Beauty,41.64,3,Cash on delivery,False
+O01780,C1133,2024-05-26,Books,22.19,1,Card,False
+O01781,C1133,2025-03-15,Fashion,44.09,2,Card,False
+O01782,C1133,2024-06-08,Fashion,28.22,3,Card,False
+O01783,C1135,2025-07-15,Home,6.11,2,Wallet,False
+O01784,C1136,2025-01-19,Fashion,57.03,3,Card,False
+O01785,C1136,2024-08-19,Fashion,64.95,1,Card,False
+O01786,C1138,2025-10-04,Home,28.47,2,Card,False
+O01787,C1138,2025-08-23,Fashion,18.15,1,Cash on delivery,False
+O01788,C1139,2025-04-15,Home,41.9,2,Cash on delivery,False
+O01789,C1140,2025-01-24,Books,21.87,1,Cash on delivery,False
+O01790,C1140,2025-04-28,Books,5.66,1,Card,False
+O01791,C1140,2025-06-03,Beauty,23.59,2,Cash on delivery,False
+O01792,C1141,2025-08-01,Electronics,50.02,2,Cash on delivery,False
+O01793,C1142,2025-10-13,Books,5.47,3,Card,True
+O01794,C1142,2025-06-04,Fashion,67.75,1,Cash on delivery,False
+O01795,C1144,2025-06-23,Books,7.62,3,Cash on delivery,False
+O01796,C1146,2024-07-03,Home,49.53,3,Card,False
+O01797,C1146,2024-05-29,Electronics,95.6,1,Cash on delivery,False
+O01798,C1146,2024-06-04,Home,47.99,1,Cash on delivery,False
+O01799,C1146,2024-06-02,Fashion,68.44,1,Cash on delivery,False
+O01800,C1146,2024-08-22,Fashion,33.66,2,Card,True
+O01801,C1147,2025-12-28,Fashion,61.44,2,Cash on delivery,False
+O01802,C1147,2025-11-15,Beauty,10.46,3,Cash on delivery,True
+O01803,C1149,2025-04-20,Electronics,102.66,2,Cash on delivery,False
+O01804,C1150,2024-10-08,Fashion,18.95,2,Card,False
+O01805,C1152,2024-06-01,Beauty,44.52,1,Card,False
+O01806,C1153,2025-10-22,Electronics,92.62,3,Cash on delivery,False
+O01807,C1153,2025-05-06,Electronics,65.71,2,Cash on delivery,False
+O01808,C1153,2025-08-04,Electronics,96.62,1,Card,False
+O01809,C1154,2025-12-11,Fashion,26.16,3,Wallet,False
+O01810,C1155,2025-04-07,Home,54.01,2,Cash on delivery,False
+O01811,C1155,2025-04-10,Beauty,36.16,3,Card,False
+O01812,C1156,2024-10-12,Fashion,33.94,1,Card,False
+O01813,C1156,2024-09-12,Home,9.9,2,Wallet,False
+O01814,C1157,2025-07-07,Electronics,106.28,1,Cash on delivery,False
+O01815,C1158,2025-12-29,Beauty,25.0,1,Card,False
+O01816,C1159,2024-06-28,Fashion,78.95,2,Card,False
+O01817,C1160,2024-09-30,Electronics,11.65,3,Card,False
+O01818,C1160,2024-04-16,Beauty,18.17,2,Cash on delivery,False
+O01819,C1161,2025-12-22,Books,13.85,1,Card,True
+O01820,C1162,2024-02-11,Beauty,48.21,3,Card,False
+O01821,C1164,2024-05-24,Books,9.49,2,Cash on delivery,False
+O01822,C1165,2024-08-23,Books,23.53,1,Card,False
+O01823,C1165,2024-07-07,Electronics,34.82,2,Card,False
+O01824,C1165,2024-05-21,Home,42.34,2,Card,False
+O01825,C1166,2024-10-28,Home,7.25,2,Cash on delivery,False
+O01826,C1167,2024-08-23,Books,23.5,2,Cash on delivery,False
+O01827,C1168,2025-03-17,Fashion,68.47,2,Cash on delivery,False
+O01828,C1168,2024-11-06,Home,38.04,1,Card,False
+O01829,C1168,2024-10-16,Fashion,19.7,3,Cash on delivery,False
+O01830,C1168,2025-02-27,Books,17.41,3,Card,False
+O01831,C1169,2024-07-26,Home,52.06,2,Card,False
+O01832,C1171,2025-09-30,Books,16.7,2,Card,False
+O01833,C1171,2025-10-16,Beauty,40.13,3,Cash on delivery,False
+O01834,C1172,2025-10-21,Fashion,69.63,3,Card,False
+O01835,C1172,2025-08-31,Home,29.73,3,Card,False
+O01836,C1173,2025-11-02,Books,9.14,3,Card,False
+O01837,C1174,2025-11-16,Home,50.19,1,Card,False
+O01838,C1174,2025-12-11,Home,49.73,2,Card,True
+O01839,C1176,2024-10-07,Fashion,26.9,1,Cash on delivery,False
+O01840,C1176,2025-05-25,Fashion,46.15,2,Card,True
+O01841,C1176,2024-10-31,Beauty,21.21,1,Wallet,False
+O01842,C1177,2025-08-01,Electronics,88.55,2,Cash on delivery,False
+O01843,C1178,2025-06-25,Home,8.42,1,Card,False
+O01844,C1178,2025-07-01,Electronics,19.92,1,Card,False
+O01845,C1178,2025-08-01,Books,23.45,3,Wallet,True
+O01846,C1179,2025-06-24,Fashion,20.98,2,Wallet,False
+O01847,C1179,2025-07-21,Beauty,44.04,1,Cash on delivery,False
+O01848,C1179,2025-08-26,Fashion,20.58,3,Cash on delivery,False
+O01849,C1179,2025-06-02,Electronics,19.9,1,Cash on delivery,False
+O01850,C1182,2025-04-16,Home,55.35,2,Card,False
+O01851,C1183,2025-06-09,Electronics,52.44,3,Cash on delivery,False
+O01852,C1183,2025-02-28,Electronics,29.58,3,Card,False
+O01853,C1184,2024-06-04,Home,39.06,2,Cash on delivery,False
+O01854,C1184,2024-10-30,Books,21.88,3,Wallet,False
+O01855,C1186,2025-10-08,Fashion,32.0,3,Card,False
+O01856,C1186,2025-10-04,Fashion,75.67,2,Cash on delivery,True
+O01857,C1187,2025-08-09,Electronics,110.96,3,Cash on delivery,False
+O01858,C1189,2024-09-03,Fashion,28.97,3,Cash on delivery,False
+O01859,C1189,2024-09-21,Electronics,50.32,2,Cash on delivery,False
+O01860,C1189,2024-10-04,Electronics,39.66,1,Cash on delivery,False
+O01861,C1189,2025-09-02,Fashion,12.05,3,Cash on delivery,False
+O01862,C1190,2025-01-19,Electronics,103.09,2,Card,False
+O01863,C1191,2025-01-06,Home,37.71,1,Card,False
+O01864,C1191,2025-02-14,Electronics,48.01,3,Card,False
+O01865,C1192,2024-07-08,Fashion,66.55,2,Card,True
+O01866,C1192,2024-08-12,Home,18.46,3,Cash on delivery,False
+O01867,C1192,2024-08-20,Books,21.91,1,Card,False
+O01868,C1192,2024-07-03,Electronics,110.91,1,Card,False
+O01869,C1192,2025-09-09,Electronics,91.88,3,Card,False
+O01870,C1194,2025-01-04,Beauty,44.55,3,Card,True
+O01871,C1194,2024-11-25,Electronics,17.44,3,Card,False
+O01872,C1197,2025-09-30,Books,8.48,3,Card,False
+O01873,C1197,2025-05-19,Books,14.87,2,Card,False
+O01874,C1197,2025-05-19,Beauty,31.2,2,Card,False
+O01875,C1198,2025-10-29,Electronics,21.67,2,Cash on delivery,False
+O01876,C1199,2024-11-20,Electronics,56.25,3,Card,False
+O01877,C1199,2025-02-24,Beauty,24.62,3,Cash on delivery,False
+O01878,C1201,2025-09-22,Fashion,27.19,1,Cash on delivery,False
+O01879,C1201,2025-09-25,Books,8.98,3,Cash on delivery,False
+O01880,C1202,2025-12-06,Home,10.76,2,Wallet,False
+O01881,C1203,2025-10-31,Fashion,44.13,3,Cash on delivery,False
+O01882,C1203,2025-09-16,Electronics,53.79,2,Card,False
+O01883,C1204,2024-09-11,Books,24.03,2,Cash on delivery,False
+O01884,C1204,2024-06-30,Home,14.76,1,Card,False
+O01885,C1204,2024-05-27,Electronics,118.39,3,Cash on delivery,False
+O01886,C1204,2024-04-03,Electronics,29.86,3,Cash on delivery,False
+O01887,C1205,2024-11-11,Electronics,112.67,3,Cash on delivery,False
+O01888,C1205,2024-09-13,Books,24.5,2,Card,False
+O01889,C1206,2025-03-27,Beauty,21.76,1,Cash on delivery,False
+O01890,C1206,2025-07-10,Home,51.58,2,Card,False
+O01891,C1208,2025-05-04,Beauty,29.48,2,Cash on delivery,False
+O01892,C1209,2024-08-27,Beauty,33.61,2,Cash on delivery,False
+O01893,C1209,2024-08-15,Home,18.03,1,Card,False
+O01894,C1210,2025-03-27,Fashion,21.08,1,Wallet,False
+O01895,C1210,2025-11-23,Books,15.57,3,Wallet,False
+O01896,C1210,2025-02-12,Home,43.85,2,Card,False
+O01897,C1211,2025-07-13,Home,11.21,1,Card,False
+O01898,C1213,2024-12-08,Home,28.58,3,Cash on delivery,False
+O01899,C1213,2024-08-24,Fashion,40.49,1,Wallet,False
+O01900,C1215,2025-01-10,Home,31.06,1,Card,False
+O01901,C1215,2025-01-25,Books,22.24,1,Cash on delivery,False
+O01902,C1216,2025-07-09,Fashion,16.43,1,Wallet,True
+O01903,C1217,2025-10-24,Beauty,40.58,2,Cash on delivery,False
+O01904,C1217,2025-12-02,Beauty,16.93,2,Cash on delivery,False
+O01905,C1219,2024-09-03,Home,47.23,2,Card,False
+O01906,C1220,2025-06-03,Fashion,45.09,2,Cash on delivery,False
+O01907,C1221,2025-11-02,Home,39.52,2,Cash on delivery,False
+O01908,C1221,2025-11-28,Electronics,62.82,1,Card,False
+O01909,C1221,2025-12-13,Electronics,11.42,3,Cash on delivery,False
+O01910,C1222,2025-05-21,Home,6.26,1,Card,False
+O01911,C1222,2025-10-21,Books,16.49,3,Card,False
+O01912,C1224,2025-03-20,Beauty,43.76,1,Cash on delivery,False
+O01913,C1225,2025-10-08,Home,13.78,2,Cash on delivery,False
+O01914,C1225,2025-10-06,Fashion,40.17,3,Wallet,True
+O01915,C1225,2025-11-10,Electronics,62.11,3,Card,True
+O01916,C1226,2024-07-20,Electronics,106.54,1,Wallet,False
+O01917,C1227,2024-10-16,Beauty,30.58,2,Cash on delivery,False
+O01918,C1228,2025-10-30,Books,10.19,3,Card,False
+O01919,C1229,2024-05-09,Home,11.78,3,Card,False
+O01920,C1230,2024-04-26,Fashion,11.54,2,Card,False
+O01921,C1231,2025-07-09,Home,57.75,1,Wallet,True
+O01922,C1232,2025-11-06,Books,23.56,2,Cash on delivery,False
+O01923,C1232,2025-12-27,Electronics,84.22,3,Cash on delivery,False
+O01924,C1233,2024-11-17,Electronics,77.04,3,Cash on delivery,False
+O01925,C1233,2024-12-17,Fashion,15.67,3,Cash on delivery,False
+O01926,C1234,2025-01-22,Fashion,77.4,2,Card,False
+O01927,C1236,2024-11-28,Fashion,59.34,3,Cash on delivery,True
+O01928,C1238,2024-04-06,Home,48.82,2,Cash on delivery,False
+O01929,C1239,2025-07-22,Electronics,12.44,3,Card,False
+O01930,C1241,2024-07-02,Beauty,30.88,1,Card,False
+O01931,C1241,2024-06-10,Fashion,72.18,1,Card,False
+O01932,C1241,2024-08-03,Electronics,40.89,2,Card,False
+O01933,C1241,2024-05-30,Books,16.68,1,Card,False
+O01934,C1242,2024-11-05,Home,49.76,2,Card,False
+O01935,C1244,2025-12-15,Fashion,20.46,3,Cash on delivery,False
+O01936,C1245,2025-12-30,Home,12.81,3,Wallet,False
+O01937,C1247,2024-07-15,Electronics,117.43,3,Card,False
+O01938,C1247,2024-09-24,Books,6.59,1,Wallet,True
+O01939,C1247,2024-11-01,Books,20.15,1,Cash on delivery,False
+O01940,C1248,2025-10-05,Fashion,24.99,3,Card,False
+O01941,C1248,2025-08-15,Home,49.42,1,Card,False
+O01942,C1249,2025-05-14,Electronics,39.13,3,Cash on delivery,False
+O01943,C1249,2025-06-21,Fashion,37.9,3,Cash on delivery,False
+O01944,C1250,2025-03-23,Home,50.1,1,Cash on delivery,False
+O01945,C1250,2024-12-08,Electronics,23.04,1,Cash on delivery,False
+O01946,C1250,2025-11-17,Electronics,21.54,2,Card,False
+O01947,C1251,2024-08-29,Fashion,68.86,1,Card,False
+O01948,C1251,2024-07-02,Beauty,43.84,3,Card,False
+O01949,C1251,2024-09-30,Books,15.9,2,Card,False
+O01950,C1252,2024-08-13,Home,33.02,3,Cash on delivery,False
+O01951,C1253,2025-11-29,Books,22.77,1,Wallet,False
+O01952,C1254,2025-04-15,Fashion,36.94,3,Card,False
+O01953,C1255,2024-08-04,Books,3.68,3,Card,False
+O01954,C1255,2024-08-23,Home,24.96,3,Card,False
+O01955,C1255,2024-03-25,Books,24.35,3,Card,False
+O01956,C1256,2025-10-13,Home,51.55,3,Cash on delivery,False
+O01957,C1256,2025-11-26,Electronics,111.77,3,Cash on delivery,False
+O01958,C1258,2024-09-01,Books,22.32,1,Card,False
+O01959,C1259,2024-02-12,Home,22.71,2,Cash on delivery,False
+O01960,C1259,2024-02-29,Electronics,105.67,1,Cash on delivery,False
+O01961,C1260,2025-06-26,Electronics,52.18,2,Cash on delivery,False
+O01962,C1263,2025-10-21,Beauty,39.27,3,Wallet,False
+O01963,C1265,2024-06-11,Books,7.78,2,Card,False
+O01964,C1266,2024-06-24,Beauty,29.42,3,Wallet,False
+O01965,C1266,2024-05-29,Fashion,31.34,2,Card,False
+O01966,C1266,2024-06-16,Fashion,51.32,3,Cash on delivery,True
+O01967,C1267,2024-10-05,Beauty,35.48,1,Cash on delivery,False
+O01968,C1267,2025-03-19,Books,19.22,2,Cash on delivery,True
+O01969,C1268,2025-08-28,Fashion,54.18,1,Card,False
+O01970,C1268,2025-06-08,Books,5.88,2,Card,False
+O01971,C1268,2025-06-17,Fashion,25.35,3,Cash on delivery,False
+O01972,C1268,2025-07-13,Beauty,43.18,3,Card,False
+O01973,C1269,2025-09-21,Fashion,51.63,2,Wallet,False
+O01974,C1270,2025-11-02,Home,38.13,1,Card,False
+O01975,C1271,2025-05-04,Books,18.3,3,Card,False
+O01976,C1271,2025-07-04,Home,44.72,2,Wallet,False
+O01977,C1273,2025-02-16,Electronics,40.54,3,Card,False
+O01978,C1273,2024-12-24,Beauty,11.86,3,Card,False
+O01979,C1275,2025-03-17,Electronics,100.39,2,Card,False
+O01980,C1275,2025-06-23,Books,20.85,1,Wallet,False
+O01981,C1275,2025-03-18,Books,8.8,1,Wallet,False
+O01982,C1275,2025-06-04,Fashion,67.52,1,Card,False
+O01983,C1276,2024-11-15,Electronics,58.57,2,Card,False
+O01984,C1276,2025-01-30,Books,23.15,2,Card,False
+O01985,C1277,2024-12-16,Home,9.62,1,Card,False
+O01986,C1279,2025-10-28,Electronics,106.18,2,Card,False
+O01987,C1280,2025-12-17,Electronics,88.37,2,Cash on delivery,False
+O01988,C1281,2025-03-11,Fashion,37.57,3,Card,False
+O01989,C1281,2024-10-04,Home,36.42,2,Wallet,False
+O01990,C1283,2025-10-01,Electronics,110.01,2,Cash on delivery,False
+O01991,C1284,2025-11-14,Fashion,65.59,1,Cash on delivery,False
+O01992,C1285,2025-04-01,Beauty,6.04,3,Card,False
+O01993,C1287,2025-06-03,Beauty,32.79,1,Card,False
+O01994,C1287,2025-08-07,Beauty,8.47,2,Wallet,False
+O01995,C1288,2024-08-05,Home,55.72,2,Card,False
+O01996,C1288,2024-05-08,Books,17.52,2,Wallet,False
+O01997,C1288,2024-06-13,Home,10.12,2,Wallet,False
+O01998,C1288,2024-05-11,Fashion,56.05,3,Card,False
+O01999,C1288,2024-06-13,Books,15.37,1,Cash on delivery,False
+O02000,C1289,2024-09-25,Fashion,40.39,2,Wallet,True
+O02001,C1289,2025-03-07,Home,50.02,3,Card,False
+O02002,C1291,2025-09-13,Electronics,21.04,1,Card,False
+O02003,C1291,2025-11-19,Electronics,38.84,3,Cash on delivery,False
+O02004,C1291,2025-10-07,Electronics,100.87,1,Card,False
+O02005,C1291,2025-08-22,Home,17.56,3,Wallet,True
+O02006,C1292,2024-10-01,Electronics,58.14,1,Card,False
+O02007,C1292,2024-07-28,Fashion,44.61,1,Card,False
+O02008,C1292,2024-05-24,Electronics,59.87,3,Card,False
+O02009,C1294,2024-06-10,Home,49.37,3,Wallet,False
+O02010,C1294,2024-06-18,Electronics,119.81,2,Card,True
+O02011,C1294,2024-12-16,Books,8.74,2,Card,False
+O02012,C1294,2025-03-26,Electronics,55.78,1,Card,False
+O02013,C1294,2024-05-06,Home,26.74,2,Cash on delivery,False
+O02014,C1295,2024-10-16,Electronics,90.78,2,Card,False
+O02015,C1296,2025-01-08,Beauty,29.17,3,Cash on delivery,False
+O02016,C1298,2024-12-07,Electronics,14.12,2,Wallet,False
+O02017,C1302,2024-06-11,Beauty,41.05,1,Card,False
+O02018,C1302,2024-07-03,Electronics,38.79,1,Cash on delivery,False
+O02019,C1302,2024-08-03,Beauty,36.08,3,Cash on delivery,False
+O02020,C1303,2024-08-28,Electronics,11.02,2,Wallet,False
+O02021,C1304,2025-10-27,Fashion,55.14,2,Wallet,False
+O02022,C1306,2025-01-20,Books,4.24,2,Card,False
+O02023,C1307,2024-12-18,Fashion,71.49,2,Card,False
+O02024,C1308,2025-10-31,Home,17.49,1,Cash on delivery,False
+O02025,C1309,2025-10-19,Fashion,38.38,1,Card,False
+O02026,C1309,2025-11-03,Books,20.15,2,Cash on delivery,False
+O02027,C1309,2025-07-21,Home,55.58,1,Wallet,True
+O02028,C1310,2024-09-03,Beauty,25.23,2,Wallet,False
+O02029,C1310,2025-09-10,Books,7.18,1,Cash on delivery,False
+O02030,C1310,2024-03-06,Home,8.17,1,Cash on delivery,False
+O02031,C1310,2024-02-13,Fashion,27.01,3,Cash on delivery,False
+O02032,C1310,2024-05-05,Fashion,19.92,1,Cash on delivery,False
+O02033,C1311,2025-08-25,Electronics,41.52,3,Cash on delivery,False
+O02034,C1311,2025-11-20,Fashion,13.17,1,Cash on delivery,False
+O02035,C1312,2025-10-20,Electronics,108.0,2,Card,False
+O02036,C1312,2025-02-12,Electronics,117.67,1,Cash on delivery,False
+O02037,C1313,2024-11-27,Electronics,86.4,3,Cash on delivery,False
+O02038,C1315,2024-08-28,Home,18.25,2,Cash on delivery,False
+O02039,C1315,2025-09-15,Fashion,20.74,3,Cash on delivery,False
+O02040,C1316,2025-04-21,Fashion,27.01,1,Card,False
+O02041,C1316,2025-10-16,Fashion,64.89,1,Cash on delivery,False
+O02042,C1316,2025-05-09,Books,5.76,1,Wallet,False
+O02043,C1317,2025-02-16,Home,44.72,3,Cash on delivery,False
+O02044,C1317,2025-04-04,Books,20.18,2,Cash on delivery,True
+O02045,C1317,2024-12-04,Fashion,42.21,2,Wallet,False
+O02046,C1318,2025-04-02,Books,8.64,3,Card,False
+O02047,C1318,2025-01-22,Electronics,96.71,1,Cash on delivery,False
+O02048,C1318,2025-02-22,Fashion,9.15,2,Card,False
+O02049,C1319,2024-10-23,Beauty,49.38,1,Wallet,False
+O02050,C1319,2024-06-15,Home,27.19,3,Card,False
+O02051,C1319,2025-02-28,Electronics,81.07,2,Cash on delivery,False
+O02052,C1320,2025-08-20,Fashion,19.22,2,Wallet,False
+O02053,C1321,2024-06-17,Fashion,19.13,3,Card,False
+O02054,C1321,2024-09-14,Home,49.27,2,Card,False
+O02055,C1321,2024-06-17,Electronics,44.16,2,Cash on delivery,False
+O02056,C1321,2024-08-06,Books,17.41,3,Card,False
+O02057,C1322,2025-05-13,Home,42.22,3,Wallet,False
+O02058,C1324,2025-06-06,Home,43.92,1,Card,False
+O02059,C1324,2025-06-04,Home,19.06,1,Cash on delivery,False
+O02060,C1325,2024-06-25,Electronics,75.43,1,Card,False
+O02061,C1325,2024-11-07,Fashion,70.37,2,Wallet,False
+O02062,C1325,2024-06-03,Electronics,14.99,1,Card,False
+O02063,C1326,2025-05-25,Home,36.1,1,Card,False
+O02064,C1327,2024-03-27,Home,20.18,2,Cash on delivery,False
+O02065,C1327,2024-04-20,Books,21.06,3,Cash on delivery,False
+O02066,C1328,2025-10-22,Home,45.42,1,Cash on delivery,False
+O02067,C1329,2025-02-07,Books,9.72,1,Cash on delivery,False
+O02068,C1330,2025-02-09,Books,14.38,1,Wallet,False
+O02069,C1330,2025-01-18,Books,13.01,3,Cash on delivery,False
+O02070,C1330,2025-01-12,Books,18.18,1,Card,False
+O02071,C1331,2024-06-28,Home,36.46,1,Card,False
+O02072,C1331,2024-07-07,Fashion,56.35,1,Cash on delivery,False
+O02073,C1331,2024-10-07,Books,21.98,2,Card,False
+O02074,C1331,2024-11-01,Books,6.28,2,Card,False
+O02075,C1332,2025-01-26,Fashion,9.92,3,Cash on delivery,False
+O02076,C1332,2024-10-21,Electronics,114.3,2,Cash on delivery,False
+O02077,C1332,2024-10-08,Electronics,119.95,1,Card,False
+O02078,C1332,2025-02-22,Electronics,47.14,2,Card,False
+O02079,C1333,2025-06-08,Electronics,96.41,2,Card,False
+O02080,C1333,2025-10-10,Books,17.69,2,Card,False
+O02081,C1334,2025-12-02,Fashion,28.3,3,Card,False
+O02082,C1335,2025-10-09,Fashion,61.99,3,Card,False
+O02083,C1335,2025-12-12,Electronics,52.3,2,Cash on delivery,False
+O02084,C1336,2025-03-17,Books,18.24,1,Cash on delivery,True
+O02085,C1337,2024-07-19,Electronics,81.3,1,Card,False
+O02086,C1337,2024-08-24,Beauty,21.56,2,Card,False
+O02087,C1338,2024-05-23,Electronics,35.91,2,Card,False
+O02088,C1338,2024-09-05,Electronics,115.75,3,Cash on delivery,False
+O02089,C1338,2024-07-03,Fashion,20.55,2,Cash on delivery,False
+O02090,C1339,2025-02-23,Home,58.71,2,Card,False
+O02091,C1340,2025-07-21,Beauty,36.12,3,Card,False
+O02092,C1342,2025-05-18,Home,36.87,1,Cash on delivery,False
+O02093,C1342,2025-05-12,Beauty,14.55,2,Card,False
+O02094,C1343,2024-03-13,Books,20.37,1,Cash on delivery,False
+O02095,C1343,2024-03-02,Home,38.27,3,Card,False
+O02096,C1344,2024-11-06,Books,20.87,2,Card,False
+O02097,C1345,2025-05-25,Fashion,55.38,1,Cash on delivery,False
+O02098,C1345,2025-03-25,Books,18.15,1,Card,False
+O02099,C1345,2024-05-20,Home,42.1,3,Wallet,False
+O02100,C1348,2025-08-05,Fashion,73.67,2,Cash on delivery,False
+O02101,C1349,2024-12-06,Fashion,24.37,2,Card,False
+O02102,C1349,2025-12-01,Home,48.55,2,Card,False
+O02103,C1349,2024-12-11,Fashion,71.9,1,Card,False
+O02104,C1349,2025-04-26,Fashion,59.42,1,Cash on delivery,False
+O02105,C1350,2025-07-28,Beauty,14.1,2,Card,False
+O02106,C1351,2025-11-16,Electronics,59.18,3,Wallet,False
+O02107,C1352,2024-12-31,Home,31.99,2,Wallet,False
+O02108,C1352,2025-01-23,Fashion,36.31,1,Cash on delivery,False
+O02109,C1353,2024-04-18,Electronics,112.74,1,Cash on delivery,False
+O02110,C1355,2025-05-19,Electronics,81.45,1,Cash on delivery,False
+O02111,C1355,2025-03-24,Home,28.05,2,Cash on delivery,False
+O02112,C1356,2025-02-01,Home,32.16,3,Card,False
+O02113,C1356,2024-12-17,Electronics,119.22,2,Card,False
+O02114,C1357,2025-09-25,Home,21.57,3,Card,False
+O02115,C1359,2025-09-25,Electronics,10.12,2,Wallet,False
+O02116,C1360,2024-04-22,Home,10.75,1,Cash on delivery,False
+O02117,C1361,2024-04-15,Beauty,27.7,1,Wallet,False
+O02118,C1362,2025-02-25,Books,24.04,3,Cash on delivery,False
+O02119,C1363,2025-01-04,Books,22.97,2,Card,False
+O02120,C1364,2024-10-15,Beauty,18.51,3,Cash on delivery,False
+O02121,C1364,2024-07-29,Beauty,44.36,2,Cash on delivery,False
+O02122,C1365,2024-09-22,Beauty,39.82,2,Cash on delivery,True
+O02123,C1366,2025-02-08,Books,14.98,1,Card,False
+O02124,C1366,2025-10-04,Home,47.6,1,Card,False
+O02125,C1367,2025-06-27,Home,16.16,1,Cash on delivery,True
+O02126,C1367,2025-06-26,Fashion,26.42,2,Cash on delivery,False
+O02127,C1367,2025-07-31,Books,13.22,3,Wallet,False
+O02128,C1367,2025-07-18,Beauty,10.33,1,Cash on delivery,False
+O02129,C1367,2025-11-16,Books,5.56,3,Card,False
+O02130,C1371,2024-08-19,Books,12.52,1,Card,False
+O02131,C1371,2024-11-28,Fashion,14.33,1,Cash on delivery,False
+O02132,C1373,2025-11-26,Books,22.56,1,Wallet,False
+O02133,C1374,2024-12-18,Beauty,24.78,2,Cash on delivery,False
+O02134,C1374,2025-03-07,Beauty,13.95,1,Cash on delivery,False
+O02135,C1374,2025-01-18,Beauty,30.21,3,Card,False
+O02136,C1374,2025-01-23,Fashion,63.46,2,Wallet,False
+O02137,C1375,2025-08-09,Fashion,62.6,1,Cash on delivery,False
+O02138,C1377,2025-03-26,Electronics,100.45,2,Card,False
+O02139,C1377,2025-04-07,Beauty,47.42,3,Cash on delivery,False
+O02140,C1378,2025-10-08,Fashion,62.62,2,Cash on delivery,True
+O02141,C1378,2025-06-16,Electronics,109.92,2,Wallet,False
+O02142,C1378,2025-09-07,Fashion,65.74,1,Wallet,False
+O02143,C1380,2025-12-25,Beauty,29.86,3,Cash on delivery,False
+O02144,C1381,2024-09-09,Books,17.43,3,Cash on delivery,False
+O02145,C1381,2025-01-19,Fashion,40.15,2,Cash on delivery,False
+O02146,C1381,2024-09-18,Home,47.99,3,Card,False
+O02147,C1382,2025-04-05,Fashion,68.9,2,Card,False
+O02148,C1382,2024-11-14,Fashion,16.7,3,Cash on delivery,False
+O02149,C1383,2024-05-06,Home,44.01,1,Card,False
+O02150,C1384,2025-06-21,Books,6.54,1,Card,False
+O02151,C1385,2024-11-12,Electronics,55.01,2,Cash on delivery,False
+O02152,C1386,2024-01-14,Books,8.39,2,Card,False
+O02153,C1386,2024-08-02,Home,47.04,1,Card,False
+O02154,C1386,2024-06-24,Books,9.73,3,Card,False
+O02155,C1387,2024-04-27,Books,10.81,1,Card,False
+O02156,C1387,2024-06-06,Home,24.28,1,Card,False
+O02157,C1388,2024-05-24,Books,10.51,2,Cash on delivery,False
+O02158,C1389,2024-11-08,Fashion,39.83,2,Card,False
+O02159,C1389,2024-03-03,Beauty,15.23,3,Cash on delivery,True
+O02160,C1390,2025-04-30,Books,13.45,2,Card,False
+O02161,C1391,2025-05-09,Electronics,77.82,1,Card,False
+O02162,C1392,2025-01-08,Books,4.72,3,Card,False
+O02163,C1395,2025-10-10,Beauty,28.78,3,Cash on delivery,False
+O02164,C1395,2025-07-02,Fashion,64.96,1,Card,False
+O02165,C1396,2025-06-30,Fashion,74.67,3,Wallet,False
+O02166,C1397,2025-06-29,Home,58.49,3,Cash on delivery,False
+O02167,C1399,2024-09-18,Fashion,24.37,2,Card,False
+O02168,C1399,2024-12-28,Fashion,51.59,2,Cash on delivery,False
+O02169,C1400,2025-03-26,Home,10.37,2,Cash on delivery,False
+O02170,C1400,2025-06-05,Home,32.24,3,Card,False
+O02171,C1401,2025-06-08,Fashion,24.95,1,Cash on delivery,False
+O02172,C1401,2025-04-10,Electronics,25.24,3,Card,False
+O02173,C1402,2025-06-03,Beauty,13.99,1,Card,False
+O02174,C1403,2025-10-08,Electronics,99.67,1,Cash on delivery,True
+O02175,C1403,2025-06-11,Books,13.48,1,Card,False
+O02176,C1404,2025-08-01,Books,8.55,3,Card,False
+O02177,C1405,2025-04-28,Books,4.9,3,Cash on delivery,False
+O02178,C1406,2024-02-22,Fashion,23.24,3,Card,False
+O02179,C1406,2024-05-13,Fashion,70.44,1,Cash on delivery,False
+O02180,C1407,2025-08-04,Fashion,63.54,3,Cash on delivery,False
+O02181,C1409,2025-07-06,Home,27.63,2,Wallet,False
+O02182,C1409,2025-01-27,Home,57.24,3,Cash on delivery,False
+O02183,C1409,2025-02-08,Electronics,19.67,1,Cash on delivery,False
+O02184,C1409,2025-11-13,Fashion,64.53,3,Cash on delivery,False
+O02185,C1409,2025-02-26,Books,13.89,2,Card,False
+O02186,C1412,2024-12-16,Books,3.19,3,Cash on delivery,False
+O02187,C1413,2025-08-25,Beauty,16.93,2,Cash on delivery,False
+O02188,C1413,2025-03-05,Home,16.59,1,Cash on delivery,False
+O02189,C1414,2025-09-07,Fashion,72.0,2,Card,False
+O02190,C1415,2025-01-09,Home,44.02,3,Cash on delivery,False
+O02191,C1415,2025-11-19,Books,20.82,1,Card,False
+O02192,C1415,2025-11-23,Books,3.54,1,Card,False
+O02193,C1416,2025-03-18,Home,23.53,1,Card,False
+O02194,C1416,2024-09-05,Electronics,18.53,3,Wallet,False
+O02195,C1416,2024-05-27,Books,6.42,1,Cash on delivery,False
+O02196,C1416,2024-07-27,Books,10.53,1,Card,False
+O02197,C1417,2024-05-13,Books,12.08,3,Card,False
+O02198,C1417,2024-05-08,Beauty,47.31,3,Cash on delivery,False
+O02199,C1418,2025-02-28,Electronics,97.15,2,Card,False
+O02200,C1419,2025-03-25,Home,10.46,1,Wallet,False
+O02201,C1419,2025-07-02,Electronics,26.06,1,Card,False
+O02202,C1420,2025-10-18,Electronics,99.37,1,Card,False
+O02203,C1421,2025-08-12,Books,3.79,3,Wallet,False
+O02204,C1421,2025-09-11,Books,10.94,3,Wallet,True
+O02205,C1422,2025-02-11,Electronics,21.15,1,Card,False
+O02206,C1423,2024-05-04,Beauty,31.55,1,Wallet,False
+O02207,C1423,2024-04-07,Electronics,59.38,3,Cash on delivery,False
+O02208,C1424,2025-12-10,Fashion,69.26,1,Cash on delivery,False
+O02209,C1425,2025-08-30,Home,39.87,3,Cash on delivery,False
+O02210,C1425,2025-05-25,Fashion,76.13,3,Wallet,False
+O02211,C1428,2024-11-29,Electronics,96.81,2,Cash on delivery,False
+O02212,C1429,2025-07-06,Books,20.27,2,Cash on delivery,False
+O02213,C1429,2024-11-01,Books,10.33,3,Cash on delivery,False
+O02214,C1429,2024-10-26,Home,32.8,2,Cash on delivery,False
+O02215,C1429,2024-10-21,Electronics,89.28,1,Cash on delivery,False
+O02216,C1429,2025-04-20,Home,6.66,1,Card,False
+O02217,C1429,2024-11-15,Electronics,80.54,2,Card,False
+O02218,C1430,2025-10-05,Books,13.22,1,Wallet,False
+O02219,C1432,2025-06-25,Electronics,25.91,1,Cash on delivery,False
+O02220,C1432,2025-08-18,Books,22.64,1,Wallet,False
+O02221,C1432,2025-12-23,Home,29.27,1,Card,False
+O02222,C1433,2024-10-15,Home,58.96,1,Card,False
+O02223,C1433,2024-11-25,Beauty,43.01,3,Cash on delivery,False
+O02224,C1433,2024-11-12,Fashion,39.44,1,Card,False
+O02225,C1433,2024-10-11,Fashion,40.02,3,Card,False
+O02226,C1434,2025-06-18,Beauty,33.48,3,Card,False
+O02227,C1434,2025-05-24,Fashion,69.47,1,Card,True
+O02228,C1434,2025-09-01,Books,23.84,1,Cash on delivery,False
+O02229,C1434,2025-10-30,Electronics,63.97,2,Wallet,False
+O02230,C1435,2025-03-01,Fashion,52.27,2,Card,False
+O02231,C1435,2025-01-25,Fashion,76.52,2,Card,False
+O02232,C1435,2025-03-06,Home,53.02,1,Card,False
+O02233,C1436,2024-11-28,Fashion,56.92,3,Card,False
+O02234,C1436,2025-10-02,Home,44.46,1,Card,False
+O02235,C1436,2025-04-26,Fashion,57.26,2,Card,False
+O02236,C1436,2025-02-14,Electronics,45.09,1,Card,False
+O02237,C1437,2025-05-19,Fashion,56.25,1,Card,False
+O02238,C1438,2024-07-23,Fashion,77.87,3,Wallet,True
+O02239,C1438,2024-05-14,Fashion,69.03,2,Cash on delivery,False
+O02240,C1438,2024-06-09,Home,12.71,1,Wallet,False
+O02241,C1439,2025-03-22,Books,7.15,1,Card,False
+O02242,C1439,2025-05-02,Fashion,28.12,1,Card,False
+O02243,C1440,2025-05-19,Electronics,95.07,1,Cash on delivery,False
+O02244,C1440,2024-07-26,Home,49.72,1,Card,False
+O02245,C1440,2024-08-21,Electronics,94.24,1,Card,False
+O02246,C1441,2024-06-16,Home,32.89,3,Card,False
+O02247,C1441,2024-08-06,Home,16.4,3,Card,False
+O02248,C1441,2024-04-22,Home,6.65,2,Wallet,False
+O02249,C1441,2025-05-04,Home,40.4,2,Cash on delivery,False
+O02250,C1442,2025-09-13,Books,11.7,3,Cash on delivery,False
+O02251,C1442,2025-08-19,Home,54.55,2,Card,False
+O02252,C1443,2025-08-15,Electronics,86.36,2,Cash on delivery,False
+O02253,C1444,2025-05-09,Fashion,25.48,1,Cash on delivery,False
+O02254,C1445,2025-11-06,Fashion,33.95,2,Cash on delivery,True
+O02255,C1446,2025-03-10,Fashion,42.18,2,Cash on delivery,False
+O02256,C1449,2024-08-18,Books,12.19,3,Wallet,True
+O02257,C1449,2025-01-26,Books,21.4,3,Wallet,False
+O02258,C1449,2024-09-10,Electronics,98.72,2,Cash on delivery,False
+O02259,C1449,2024-07-07,Electronics,19.07,3,Cash on delivery,False
+O02260,C1451,2024-08-24,Electronics,109.18,3,Card,False
+O02261,C1452,2025-03-20,Beauty,20.61,3,Card,False
+O02262,C1453,2025-11-25,Fashion,56.46,3,Card,False
+O02263,C1453,2025-09-12,Electronics,94.17,1,Cash on delivery,False
+O02264,C1453,2025-10-21,Fashion,70.81,3,Cash on delivery,False
+O02265,C1454,2024-09-25,Home,30.12,1,Wallet,False
+O02266,C1455,2025-10-17,Books,11.45,1,Card,False
+O02267,C1456,2025-08-10,Electronics,97.4,1,Cash on delivery,False
+O02268,C1457,2024-05-15,Home,53.47,2,Cash on delivery,True
+O02269,C1457,2024-04-22,Beauty,6.12,2,Card,False
+O02270,C1457,2024-05-07,Fashion,42.02,3,Wallet,False
+O02271,C1458,2025-04-17,Beauty,23.47,2,Cash on delivery,False
+O02272,C1460,2025-05-22,Fashion,32.18,2,Cash on delivery,False
+O02273,C1460,2025-08-12,Beauty,29.51,2,Cash on delivery,False
+O02274,C1461,2024-06-08,Fashion,48.64,3,Cash on delivery,False
+O02275,C1461,2024-07-07,Electronics,19.6,1,Card,False
+O02276,C1461,2024-05-31,Books,12.14,1,Card,False
+O02277,C1462,2025-07-16,Home,35.47,2,Wallet,False
+O02278,C1463,2025-01-12,Home,38.27,2,Cash on delivery,False
+
+> Personal sample project on **synthetic ticket data** generated for practice (fixed seed). Not client work. No real customers or company.
+
+## Problem
+A support team lead needs one page that shows service quality at a glance: volume, customer satisfaction (CSAT), speed of first response, first-contact resolution, and which channels and issue types need attention.
+
+## Data
+6,000 synthetic tickets (Jul-Dec 2025) with channel (chat, email, phone), issue type, first response time, resolution time, CSAT score 1-5 and a first-contact-resolution flag. File: `tickets_synthetic.csv`.
+
+## Method
+Pandas to compute the KPIs (`kpis.json`), then a single self-contained web page (`index.html`) with KPI cards and SVG charts. No libraries needed, so it can be hosted on GitHub Pages as is.
+
+## Findings (synthetic data)
+- 6,000 tickets, average CSAT 3.95/5, 75% of customers satisfied (4 or 5), median first response 7.3 minutes, first-contact resolution 67%.
+- Email is the weak channel: median first response 161 minutes and CSAT 3.49, against 4.18 for chat and 4.23 for phone.
+- Delivery is the largest issue type (1,670 tickets, 28%).
+- CSAT is flat across months (3.92 to 3.97), so improvement has to come from channel mix and email speed, not from a time trend.
+
+## Tools
+Python, Pandas, HTML/CSS, SVG.
+
+## Files
+`index.html` (the dashboard, open it in a browser), `build.py`, `tickets_synthetic.csv`, `kpis.json`
+
+Note: `tickets_synthetic.csv` is created by `python build.py`.
